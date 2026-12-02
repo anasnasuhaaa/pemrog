@@ -1,0 +1,168 @@
+2026.11.30 18:24:13 INFO  Started: Metals version 1.6.9 in folders '/home/ansupedia/Documents/pemrog/judgles/14/C_Penjualan_Barang' for client Visual Studio Code 1.146.0.[0m
+2026.11.30 18:24:13 INFO  Memory monitor started[0m
+2026.11.30 18:24:13 WARN  Using H2 2.5.250 which is newer than the version Flyway has been verified with. The latest verified version of H2 is 2.3.232.[0m
+2026.11.30 18:24:14 INFO  no build target found for /home/ansupedia/Documents/pemrog/judgles/14/C_Penjualan_Barang/SoalC.scala. Using presentation compiler with project's scala-library version: 3.3.8[0m
+2026.11.30 18:24:15 INFO  no build target found for /home/ansupedia/Documents/pemrog/judgles/14/C_Penjualan_Barang/SoalC.scala. Using presentation compiler with project's scala-library version: 3.3.8[0m
+2026.11.30 18:24:15 INFO  no build target found for /home/ansupedia/Documents/pemrog/judgles/14/C_Penjualan_Barang/SoalC.scala. Using presentation compiler with project's scala-library version: 3.3.8[0m
+Nov 30, 2026 6:24:16 PM org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+WARNING: Unmatched cancel notification for request id 2
+2026.11.30 18:24:15 INFO  no build target found for /home/ansupedia/Documents/pemrog/judgles/14/C_Penjualan_Barang/SoalC.scala. Using presentation compiler with project's scala-library version: 3.3.8[0m
+Nov 30, 2026 6:24:16 PM org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+WARNING: Unmatched cancel notification for request id 8
+Nov 30, 2026 6:24:16 PM org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+WARNING: Unmatched cancel notification for request id 6
+2026.11.30 18:24:15 INFO  no build target found for /home/ansupedia/Documents/pemrog/judgles/14/C_Penjualan_Barang/SoalC.scala. Using presentation compiler with project's scala-library version: 3.3.8[0m
+2026.11.30 18:24:15 INFO  no build target found for /home/ansupedia/Documents/pemrog/judgles/14/C_Penjualan_Barang/SoalC.scala. Using presentation compiler with project's scala-library version: 3.3.8[0m
+2026.11.30 18:24:15 INFO  no build target found for /home/ansupedia/Documents/pemrog/judgles/14/C_Penjualan_Barang/SoalC.scala. Using presentation compiler with project's scala-library version: 3.3.8[0m
+2026.11.30 18:24:16 INFO  no build target found for /home/ansupedia/Documents/pemrog/judgles/14/C_Penjualan_Barang/SoalC.scala. Using presentation compiler with project's scala-library version: 3.3.8[0m
+2026.11.30 18:24:16 INFO  no build target found for /home/ansupedia/Documents/pemrog/judgles/14/C_Penjualan_Barang/SoalC.scala. Using presentation compiler with project's scala-library version: 3.3.8[0m
+2026.11.30 18:24:17 WARN  no build target for: /home/ansupedia/Documents/pemrog/judgles/14/C_Penjualan_Barang/SoalC.scala[0m
+2026.11.30 18:24:17 INFO  no build target found for /home/ansupedia/Documents/pemrog/judgles/14/C_Penjualan_Barang/SoalC.scala. Using presentation compiler with project's scala-library version: 3.3.8[0m
+2026.11.30 18:24:16 INFO  no build target found for /home/ansupedia/Documents/pemrog/judgles/14/C_Penjualan_Barang/SoalC.scala. Using presentation compiler with project's scala-library version: 3.3.8[0m
+2026.11.30 18:24:16 INFO  no build target found for /home/ansupedia/Documents/pemrog/judgles/14/C_Penjualan_Barang/SoalC.scala. Using presentation compiler with project's scala-library version: 3.3.8[0m
+2026.11.30 18:24:16 INFO  no build target found for /home/ansupedia/Documents/pemrog/judgles/14/C_Penjualan_Barang/SoalC.scala. Using presentation compiler with project's scala-library version: 3.3.8[0m
+2026.11.30 18:24:16 INFO  no build target found for /home/ansupedia/Documents/pemrog/judgles/14/C_Penjualan_Barang/SoalC.scala. Using presentation compiler with project's scala-library version: 3.3.8[0m
+2026.11.30 18:24:18 INFO  no build target found for /home/ansupedia/Documents/pemrog/judgles/14/C_Penjualan_Barang/SoalC.scala. Using presentation compiler with project's scala-library version: 3.3.8[0m
+2026.11.30 18:24:19 INFO  no build target found for /home/ansupedia/Documents/pemrog/judgles/14/C_Penjualan_Barang/SoalC.scala. Using presentation compiler with project's scala-library version: 3.3.8[0m
+2026.11.30 18:24:19 INFO  no build target found for /home/ansupedia/Documents/pemrog/judgles/14/C_Penjualan_Barang/SoalC.scala. Using presentation compiler with project's scala-library version: 3.3.8[0m
+2026.11.30 18:24:19 INFO  no build target found for /home/ansupedia/Documents/pemrog/judgles/14/C_Penjualan_Barang/SoalC.scala. Using presentation compiler with project's scala-library version: 3.3.8[0m
+2026.11.30 18:24:19 INFO  no build target found for /home/ansupedia/Documents/pemrog/judgles/14/C_Penjualan_Barang/SoalC.scala. Using presentation compiler with project's scala-library version: 3.3.8[0m
+2026.11.30 18:24:19 INFO  no build target found for /home/ansupedia/Documents/pemrog/judgles/14/C_Penjualan_Barang/SoalC.scala. Using presentation compiler with project's scala-library version: 3.3.8[0m
+Nov 30, 2026 6:24:20 PM org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+WARNING: Unmatched cancel notification for request id 28
+2026.11.30 18:24:20 INFO  no build target found for /home/ansupedia/Documents/pemrog/judgles/14/C_Penjualan_Barang/SoalC.scala. Using presentation compiler with project's scala-library version: 3.3.8[0m
+2026.11.30 18:24:20 INFO  no build target found for /home/ansupedia/Documents/pemrog/judgles/14/C_Penjualan_Barang/SoalC.scala. Using presentation compiler with project's scala-library version: 3.3.8[0m
+2026.11.30 18:24:20 INFO  no build target found for /home/ansupedia/Documents/pemrog/judgles/14/C_Penjualan_Barang/SoalC.scala. Using presentation compiler with project's scala-library version: 3.3.8[0m
+2026.11.30 18:24:20 INFO  no build target found for /home/ansupedia/Documents/pemrog/judgles/14/C_Penjualan_Barang/SoalC.scala. Using presentation compiler with project's scala-library version: 3.3.8[0m
+2026.11.30 18:24:21 INFO  no build target found for /home/ansupedia/Documents/pemrog/judgles/14/C_Penjualan_Barang/SoalC.scala. Using presentation compiler with project's scala-library version: 3.3.8[0m
+2026.11.30 18:24:25 INFO  no build target found for /home/ansupedia/Documents/pemrog/judgles/14/C_Penjualan_Barang/SoalC.scala. Using presentation compiler with project's scala-library version: 3.3.8[0m
+2026.11.30 18:24:28 INFO  no build target found for /home/ansupedia/Documents/pemrog/judgles/14/C_Penjualan_Barang/SoalC.scala. Using presentation compiler with project's scala-library version: 3.3.8[0m
+Nov 30, 2026 6:24:29 PM org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+WARNING: Unmatched cancel notification for request id 44
+2026.11.30 18:24:29 INFO  no build target found for /home/ansupedia/Documents/pemrog/judgles/14/C_Penjualan_Barang/SoalC.scala. Using presentation compiler with project's scala-library version: 3.3.8[0m
+2026.11.30 18:24:29 INFO  no build target found for /home/ansupedia/Documents/pemrog/judgles/14/C_Penjualan_Barang/SoalC.scala. Using presentation compiler with project's scala-library version: 3.3.8[0m
+2026.11.30 18:24:29 INFO  no build target found for /home/ansupedia/Documents/pemrog/judgles/14/C_Penjualan_Barang/SoalC.scala. Using presentation compiler with project's scala-library version: 3.3.8[0m
+Nov 30, 2026 6:24:30 PM org.eclipse.lsp4j.jsonrpc.services.GenericEndpoint notify
+INFO: Unsupported notification method: $/setTrace
+2026.11.30 18:24:31 INFO  no build target found for /home/ansupedia/Documents/pemrog/judgles/14/C_Penjualan_Barang/SoalC.scala. Using presentation compiler with project's scala-library version: 3.3.8[0m
+2026.11.30 18:24:31 WARN  no build target for: /home/ansupedia/Documents/pemrog/judgles/14/C_Penjualan_Barang/SoalC.scala[0m
+2026.11.30 18:24:31 INFO  no build target found for /home/ansupedia/Documents/pemrog/judgles/14/C_Penjualan_Barang/SoalC.scala. Using presentation compiler with project's scala-library version: 3.3.8[0m
+2026.11.30 18:24:31 INFO  no build target found for /home/ansupedia/Documents/pemrog/judgles/14/C_Penjualan_Barang/SoalC.scala. Using presentation compiler with project's scala-library version: 3.3.8[0m
+2026.11.30 18:24:32 INFO  no build target found for /home/ansupedia/Documents/pemrog/judgles/14/C_Penjualan_Barang/SoalC.scala. Using presentation compiler with project's scala-library version: 3.3.8[0m
+2026.11.30 18:24:32 INFO  no build target found for /home/ansupedia/Documents/pemrog/judgles/14/C_Penjualan_Barang/SoalC.scala. Using presentation compiler with project's scala-library version: 3.3.8[0m
+2026.11.30 18:24:32 INFO  no build target found for /home/ansupedia/Documents/pemrog/judgles/14/C_Penjualan_Barang/SoalC.scala. Using presentation compiler with project's scala-library version: 3.3.8[0m
+2026.11.30 18:24:34 WARN  no build target for: /home/ansupedia/Documents/pemrog/judgles/14/C_Penjualan_Barang/SoalC.scala[0m
+2026.11.30 18:24:34 INFO  no build target found for /home/ansupedia/Documents/pemrog/judgles/14/C_Penjualan_Barang/SoalC.scala. Using presentation compiler with project's scala-library version: 3.3.8[0m
+2026.11.30 18:24:34 INFO  Running List(/home/ansupedia/.local/share/coursier/bin/scala-cli, setup-ide, /home/ansupedia/Documents/pemrog/judgles/14/C_Penjualan_Barang)[0m
+2026.11.30 18:24:34 INFO  no build target found for /home/ansupedia/Documents/pemrog/judgles/14/C_Penjualan_Barang/SoalC.scala. Using presentation compiler with project's scala-library version: 3.3.8[0m
+2026.11.30 18:24:34 INFO  no build target found for /home/ansupedia/Documents/pemrog/judgles/14/C_Penjualan_Barang/SoalC.scala. Using presentation compiler with project's scala-library version: 3.3.8[0m
+2026.11.30 18:24:34 INFO  no build target found for /home/ansupedia/Documents/pemrog/judgles/14/C_Penjualan_Barang/SoalC.scala. Using presentation compiler with project's scala-library version: 3.3.8[0m
+2026.11.30 18:24:36 WARN  no build target for: /home/ansupedia/Documents/pemrog/judgles/14/C_Penjualan_Barang/SoalC.scala[0m
+2026.11.30 18:24:36 INFO  no build target found for /home/ansupedia/Documents/pemrog/judgles/14/C_Penjualan_Barang/SoalC.scala. Using presentation compiler with project's scala-library version: 3.3.8[0m
+2026.11.30 18:24:37 INFO  no build target found for /home/ansupedia/Documents/pemrog/judgles/14/C_Penjualan_Barang/SoalC.scala. Using presentation compiler with project's scala-library version: 3.3.8[0m
+2026.11.30 18:24:36 INFO  no build target found for /home/ansupedia/Documents/pemrog/judgles/14/C_Penjualan_Barang/SoalC.scala. Using presentation compiler with project's scala-library version: 3.3.8[0m
+2026.11.30 18:25:15 INFO  Shutting down server[0m
+2026.11.30 18:25:15 INFO  Memory monitor stopped[0m
+2026.11.30 18:25:15 INFO  shutting down Metals[0m
+2026.11.30 18:25:15 INFO  Attempting to connect to the build server...[0m
+2026.11.30 18:25:15 WARN  sql closed: select selected_server from chosen_build_server;[0m
+2026.11.30 18:25:15 INFO  Exiting server[0m
+2026.11.30 18:25:41 INFO  Started: Metals version 1.6.9 in folders '/home/ansupedia/Documents/pemrog/judgles/14/C_Penjualan_Barang' for client Visual Studio Code 1.146.0.[0m
+2026.11.30 18:25:41 INFO  Memory monitor started[0m
+2026.11.30 18:25:42 WARN  Using H2 2.5.250 which is newer than the version Flyway has been verified with. The latest verified version of H2 is 2.3.232.[0m
+2026.11.30 18:25:42 INFO  no build target found for /home/ansupedia/Documents/pemrog/judgles/14/C_Penjualan_Barang/SoalC.scala. Using presentation compiler with project's scala-library version: 3.3.8[0m
+Nov 30, 2026 6:25:44 PM org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+WARNING: Unmatched cancel notification for request id 2
+2026.11.30 18:25:44 INFO  no build target found for /home/ansupedia/Documents/pemrog/judgles/14/C_Penjualan_Barang/SoalC.scala. Using presentation compiler with project's scala-library version: 3.3.8[0m
+2026.11.30 18:25:44 INFO  no build target found for /home/ansupedia/Documents/pemrog/judgles/14/C_Penjualan_Barang/SoalC.scala. Using presentation compiler with project's scala-library version: 3.3.8[0m
+2026.11.30 18:25:44 INFO  no build target found for /home/ansupedia/Documents/pemrog/judgles/14/C_Penjualan_Barang/SoalC.scala. Using presentation compiler with project's scala-library version: 3.3.8[0m
+2026.11.30 18:25:44 INFO  Attempting to connect to the build server...[0m
+Nov 30, 2026 6:25:44 PM org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+WARNING: Unmatched cancel notification for request id 6
+2026.11.30 18:25:44 INFO  no build target found for /home/ansupedia/Documents/pemrog/judgles/14/C_Penjualan_Barang/SoalC.scala. Using presentation compiler with project's scala-library version: 3.3.8[0m
+2026.11.30 18:25:44 INFO  Running BSP server List(/home/ansupedia/.local/share/coursier/bin/.scala-cli.aux, bsp, --json-options, /home/ansupedia/Documents/pemrog/judgles/14/C_Penjualan_Barang/.scala-build/ide-options-v2.json, --json-launcher-options, /home/ansupedia/Documents/pemrog/judgles/14/C_Penjualan_Barang/.scala-build/ide-launcher-options.json, --envs-file, /home/ansupedia/Documents/pemrog/judgles/14/C_Penjualan_Barang/.scala-build/ide-envs.json, /home/ansupedia/Documents/pemrog/judgles/14/C_Penjualan_Barang)[0m
+2026.11.30 18:25:44 INFO  Tracing is disabled for protocol BSP. To enable tracing of incoming and outgoing JSON messages, create an empty file at /home/ansupedia/Documents/pemrog/judgles/14/C_Penjualan_Barang/.metals/bsp.trace.json or /home/ansupedia/.cache/metals/bsp.trace.json[0m
+Nov 30, 2026 6:25:44 PM org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+WARNING: Unmatched cancel notification for request id 3
+2026.11.30 18:25:44 INFO  no build target found for /home/ansupedia/Documents/pemrog/judgles/14/C_Penjualan_Barang/SoalC.scala. Using presentation compiler with project's scala-library version: 3.3.8[0m
+2026.11.30 18:25:45 INFO  time: Connected to build server in 1.15s[0m
+2026.11.30 18:25:45 INFO  Connected to Build server: scala-cli v1.18.0[0m
+2026.11.30 18:25:45 INFO  time: Imported build in 0.11s[0m
+2026.11.30 18:25:45 INFO  compiling c_penjualan_barang_41e103cfb2 (1 scala source)[0m
+2026.11.30 18:25:47 INFO  time: compiled C_Penjualan_Barang_41e103cfb2 in 1.47s[0m
+2026.11.30 18:25:47 INFO  compiling c_penjualan_barang_41e103cfb2 (1 scala source)[0m
+2026.11.30 18:25:48 INFO  time: compiled C_Penjualan_Barang_41e103cfb2 in 1.42s[0m
+Nov 30, 2026 6:25:49 PM org.eclipse.lsp4j.jsonrpc.services.GenericEndpoint notify
+INFO: Unsupported notification method: $/setTrace
+2026.11.30 18:26:06 WARN  Using H2 2.5.250 which is newer than the version Flyway has been verified with. The latest verified version of H2 is 2.3.232.[0m
+2026.11.30 18:26:07 INFO  Shut down connection with build server.[0m
+java.lang.InterruptedException: sleep interrupted
+	at java.base/java.lang.Thread.sleepNanos0(Native Method)
+	at java.base/java.lang.Thread.sleepNanos(Thread.java:562)
+	at java.base/java.lang.Thread.sleep(Thread.java:593)
+	at scala.meta.internal.pc.CompilerJobQueue.delay(CompilerJobQueue.scala:102)
+	at scala.meta.internal.pc.CompilerJobQueue.shutdown(CompilerJobQueue.scala:79)
+	at scala.meta.internal.pc.CompilerAccess.shutdown(CompilerAccess.scala:57)
+	at dotty.tools.pc.ScalaPresentationCompiler.shutdown(ScalaPresentationCompiler.scala:270)
+	at scala.meta.internal.metals.CompilerConfiguration$LazyCompiler.$anonfun$shutdown$1(CompilerConfiguration.scala:175)
+	at scala.meta.internal.metals.CompilerConfiguration$LazyCompiler.$anonfun$shutdown$1$adapted(CompilerConfiguration.scala:174)
+	at scala.concurrent.impl.Promise$Transformation.run(Promise.scala:517)
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1090)
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:614)
+	at java.base/java.lang.Thread.run(Thread.java:1527)
+2026.11.30 18:29:15 INFO  Started: Metals version 1.6.9 in folders '/home/ansupedia/Documents/pemrog/judgles/14/C_Penjualan_Barang' for client Visual Studio Code 1.146.0.[0m
+2026.11.30 18:29:15 INFO  Memory monitor started[0m
+2026.11.30 18:29:15 WARN  Using H2 2.5.250 which is newer than the version Flyway has been verified with. The latest verified version of H2 is 2.3.232.[0m
+2026.11.30 18:29:16 INFO  no build target found for /home/ansupedia/Documents/pemrog/judgles/14/C_Penjualan_Barang/SoalC.scala. Using presentation compiler with project's scala-library version: 3.3.8[0m
+Nov 30, 2026 6:29:17 PM org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+WARNING: Unmatched cancel notification for request id 2
+2026.11.30 18:29:16 INFO  no build target found for /home/ansupedia/Documents/pemrog/judgles/14/C_Penjualan_Barang/SoalC.scala. Using presentation compiler with project's scala-library version: 3.3.8[0m
+2026.11.30 18:29:16 INFO  no build target found for /home/ansupedia/Documents/pemrog/judgles/14/C_Penjualan_Barang/SoalC.scala. Using presentation compiler with project's scala-library version: 3.3.8[0m
+2026.11.30 18:29:17 INFO  Attempting to connect to the build server...[0m
+2026.11.30 18:29:17 INFO  Running BSP server List(/home/ansupedia/.local/share/coursier/bin/.scala-cli.aux, bsp, --json-options, /home/ansupedia/Documents/pemrog/judgles/14/C_Penjualan_Barang/.scala-build/ide-options-v2.json, --json-launcher-options, /home/ansupedia/Documents/pemrog/judgles/14/C_Penjualan_Barang/.scala-build/ide-launcher-options.json, --envs-file, /home/ansupedia/Documents/pemrog/judgles/14/C_Penjualan_Barang/.scala-build/ide-envs.json, /home/ansupedia/Documents/pemrog/judgles/14/C_Penjualan_Barang)[0m
+2026.11.30 18:29:17 INFO  no build target found for /home/ansupedia/Documents/pemrog/judgles/14/C_Penjualan_Barang/SoalC.scala. Using presentation compiler with project's scala-library version: 3.3.8[0m
+2026.11.30 18:29:17 INFO  Tracing is disabled for protocol BSP. To enable tracing of incoming and outgoing JSON messages, create an empty file at /home/ansupedia/Documents/pemrog/judgles/14/C_Penjualan_Barang/.metals/bsp.trace.json or /home/ansupedia/.cache/metals/bsp.trace.json[0m
+Nov 30, 2026 6:29:17 PM org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+WARNING: Unmatched cancel notification for request id 8
+Nov 30, 2026 6:29:17 PM org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+WARNING: Unmatched cancel notification for request id 5
+2026.11.30 18:29:17 INFO  no build target found for /home/ansupedia/Documents/pemrog/judgles/14/C_Penjualan_Barang/SoalC.scala. Using presentation compiler with project's scala-library version: 3.3.8[0m
+2026.11.30 18:29:17 INFO  no build target found for /home/ansupedia/Documents/pemrog/judgles/14/C_Penjualan_Barang/SoalC.scala. Using presentation compiler with project's scala-library version: 3.3.8[0m
+2026.11.30 18:29:17 INFO  no build target found for /home/ansupedia/Documents/pemrog/judgles/14/C_Penjualan_Barang/SoalC.scala. Using presentation compiler with project's scala-library version: 3.3.8[0m
+2026.11.30 18:29:17 INFO  no build target found for /home/ansupedia/Documents/pemrog/judgles/14/C_Penjualan_Barang/SoalC.scala. Using presentation compiler with project's scala-library version: 3.3.8[0m
+Nov 30, 2026 6:29:17 PM org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+WARNING: Unmatched cancel notification for request id 1
+2026.11.30 18:29:17 INFO  no build target found for /home/ansupedia/Documents/pemrog/judgles/14/C_Penjualan_Barang/SoalC.scala. Using presentation compiler with project's scala-library version: 3.3.8[0m
+2026.11.30 18:29:17 INFO  no build target found for /home/ansupedia/Documents/pemrog/judgles/14/C_Penjualan_Barang/SoalC.scala. Using presentation compiler with project's scala-library version: 3.3.8[0m
+Nov 30, 2026 6:29:18 PM org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+WARNING: Unmatched cancel notification for request id 15
+2026.11.30 18:29:17 INFO  no build target found for /home/ansupedia/Documents/pemrog/judgles/14/C_Penjualan_Barang/SoalC.scala. Using presentation compiler with project's scala-library version: 3.3.8[0m
+2026.11.30 18:29:17 INFO  no build target found for /home/ansupedia/Documents/pemrog/judgles/14/C_Penjualan_Barang/SoalC.scala. Using presentation compiler with project's scala-library version: 3.3.8[0m
+2026.11.30 18:29:18 INFO  time: Connected to build server in 1.24s[0m
+2026.11.30 18:29:18 INFO  Connected to Build server: scala-cli v1.18.0[0m
+2026.11.30 18:29:18 INFO  time: Imported build in 0.11s[0m
+2026.11.30 18:29:18 INFO  compiling c_penjualan_barang_41e103cfb2 (1 scala source)[0m
+Nov 30, 2026 6:29:19 PM org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+WARNING: Unmatched cancel notification for request id 23
+Nov 30, 2026 6:29:20 PM org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+WARNING: Unmatched cancel notification for request id 26
+Nov 30, 2026 6:29:20 PM org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+WARNING: Unmatched cancel notification for request id 27
+2026.11.30 18:29:20 INFO  time: compiled C_Penjualan_Barang_41e103cfb2 in 1.78s[0m
+2026.11.30 18:29:20 INFO  compiling c_penjualan_barang_41e103cfb2 (1 scala source)[0m
+2026.11.30 18:29:22 INFO  time: compiled C_Penjualan_Barang_41e103cfb2 in 1.37s[0m
+2026.11.30 18:29:22 WARN  Using H2 2.5.250 which is newer than the version Flyway has been verified with. The latest verified version of H2 is 2.3.232.[0m
+2026.11.30 18:29:24 INFO  time: indexed workspace in 5.56s[0m
+2026.11.30 18:29:24 INFO  compiling c_penjualan_barang_41e103cfb2 (1 scala source)[0m
+2026.11.30 18:29:24 INFO  time: compiled C_Penjualan_Barang_41e103cfb2 in 0.7s[0m
+Nov 30, 2026 6:29:50 PM org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+WARNING: Unmatched cancel notification for request id 137
+Nov 30, 2026 6:29:58 PM org.eclipse.lsp4j.jsonrpc.services.GenericEndpoint notify
+INFO: Unsupported notification method: $/setTrace
+Nov 30, 2026 6:29:59 PM org.eclipse.lsp4j.jsonrpc.services.GenericEndpoint notify
+INFO: Unsupported notification method: $/setTrace
+2026.11.30 18:31:15 INFO  Shutting down server[0m
+2026.11.30 18:31:15 INFO  Memory monitor stopped[0m
+2026.11.30 18:31:15 INFO  shutting down Metals[0m
+2026.11.30 18:31:15 INFO  Shut down connection with build server.[0m
+2026.11.30 18:31:15 INFO  Exiting server[0m

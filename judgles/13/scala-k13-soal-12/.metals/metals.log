@@ -799,3 +799,6 @@ WARNING: Unmatched cancel notification for request id 1334
 2026.11.23 16:36:36 INFO  no build target found for /home/ansupedia/Documents/pemrog/judgles/13/scala-k13-soal-12/SoalC.scala. Using presentation compiler with project's scala-library version: 3.3.8[0m
 2026.11.23 16:36:36 INFO  no build target found for /home/ansupedia/Documents/pemrog/judgles/13/scala-k13-soal-12/SoalC.scala. Using presentation compiler with project's scala-library version: 3.3.8[0m
 2026.11.23 16:38:26 INFO  no build target found for /home/ansupedia/Documents/pemrog/judgles/13/scala-k13-soal-12/SoalC.scala. Using presentation compiler with project's scala-library version: 3.3.8[0m
+2026.11.23 16:40:59 INFO  no build target found for /home/ansupedia/Documents/pemrog/judgles/13/scala-k13-soal-12/SoalB.scala. Using presentation compiler with project's scala-library version: 3.3.8[0m
+2026.11.23 16:40:59 WARN  no build target for: /home/ansupedia/Documents/pemrog/judgles/13/scala-k13-soal-12/SoalB.scala[0m
+2026.11.23 16:40:59 INFO  no build target found for /home/ansupedia/Documents/pemrog/judgles/13/scala-k13-soal-12/SoalB.scala. Using presentation compiler with project's scala-library version: 3.3.8[0m
