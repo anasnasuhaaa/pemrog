@@ -1,0 +1,694 @@
+2026.12.07 16:09:23 INFO  Started: Metals version 1.6.9 in folders '/home/ansupedia/Documents/pemrog/judgles/15' for client Visual Studio Code 1.146.0.[0m
+2026.12.07 16:09:23 INFO  Memory monitor started[0m
+2026.12.07 16:09:25 WARN  Using H2 2.5.250 which is newer than the version Flyway has been verified with. The latest verified version of H2 is 2.3.232.[0m
+2026.12.07 16:09:26 INFO  no build target found for /home/ansupedia/Documents/pemrog/judgles/15/Soal1.scala. Using presentation compiler with project's scala-library version: 3.3.8[0m
+2026.12.07 16:09:26 INFO  no build target found for /home/ansupedia/Documents/pemrog/judgles/15/Soal1.scala. Using presentation compiler with project's scala-library version: 3.3.8[0m
+2026.12.07 16:09:31 INFO  no build target found for /home/ansupedia/Documents/pemrog/judgles/15/Soal1.scala. Using presentation compiler with project's scala-library version: 3.3.8[0m
+Dec 07, 2026 4:09:31 PM org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+WARNING: Unmatched cancel notification for request id 4
+2026.12.07 16:09:31 INFO  no build target found for /home/ansupedia/Documents/pemrog/judgles/15/Soal1.scala. Using presentation compiler with project's scala-library version: 3.3.8[0m
+2026.12.07 16:09:31 INFO  no build target found for /home/ansupedia/Documents/pemrog/judgles/15/Soal1.scala. Using presentation compiler with project's scala-library version: 3.3.8[0m
+2026.12.07 16:09:31 INFO  no build target found for /home/ansupedia/Documents/pemrog/judgles/15/Soal1.scala. Using presentation compiler with project's scala-library version: 3.3.8[0m
+2026.12.07 16:09:31 INFO  no build target found for /home/ansupedia/Documents/pemrog/judgles/15/Soal1.scala. Using presentation compiler with project's scala-library version: 3.3.8[0m
+2026.12.07 16:09:31 INFO  no build target found for /home/ansupedia/Documents/pemrog/judgles/15/Soal1.scala. Using presentation compiler with project's scala-library version: 3.3.8[0m
+2026.12.07 16:09:31 INFO  no build target found for /home/ansupedia/Documents/pemrog/judgles/15/Soal1.scala. Using presentation compiler with project's scala-library version: 3.3.8[0m
+Dec 07, 2026 4:09:32 PM org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+WARNING: Unmatched cancel notification for request id 19
+2026.12.07 16:09:31 INFO  no build target found for /home/ansupedia/Documents/pemrog/judgles/15/Soal1.scala. Using presentation compiler with project's scala-library version: 3.3.8[0m
+2026.12.07 16:09:31 INFO  no build target found for /home/ansupedia/Documents/pemrog/judgles/15/Soal1.scala. Using presentation compiler with project's scala-library version: 3.3.8[0m
+Dec 07, 2026 4:09:32 PM org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+WARNING: Unmatched cancel notification for request id 23
+2026.12.07 16:09:31 INFO  no build target found for /home/ansupedia/Documents/pemrog/judgles/15/Soal1.scala. Using presentation compiler with project's scala-library version: 3.3.8[0m
+2026.12.07 16:09:31 INFO  no build target found for /home/ansupedia/Documents/pemrog/judgles/15/Soal1.scala. Using presentation compiler with project's scala-library version: 3.3.8[0m
+2026.12.07 16:09:32 INFO  no build target found for /home/ansupedia/Documents/pemrog/judgles/15/Soal1.scala. Using presentation compiler with project's scala-library version: 3.3.8[0m
+2026.12.07 16:09:32 INFO  no build target found for /home/ansupedia/Documents/pemrog/judgles/15/Soal1.scala. Using presentation compiler with project's scala-library version: 3.3.8[0m
+Dec 07, 2026 4:09:32 PM org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+WARNING: Unmatched cancel notification for request id 28
+Dec 07, 2026 4:09:32 PM org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+WARNING: Unmatched cancel notification for request id 29
+2026.12.07 16:09:32 INFO  no build target found for /home/ansupedia/Documents/pemrog/judgles/15/Soal1.scala. Using presentation compiler with project's scala-library version: 3.3.8[0m
+2026.12.07 16:09:32 INFO  no build target found for /home/ansupedia/Documents/pemrog/judgles/15/Soal1.scala. Using presentation compiler with project's scala-library version: 3.3.8[0m
+2026.12.07 16:09:32 WARN  no build target for: /home/ansupedia/Documents/pemrog/judgles/15/Soal1.scala[0m
+2026.12.07 16:09:32 INFO  no build target found for /home/ansupedia/Documents/pemrog/judgles/15/Soal1.scala. Using presentation compiler with project's scala-library version: 3.3.8[0m
+2026.12.07 16:09:32 INFO  Created report: Optional[file:///home/ansupedia/Documents/pemrog/judgles/15/file:/home/ansupedia/Documents/pemrog/judgles/15/Soal1.scala][0m
+2026.12.07 16:09:32 INFO  expected identifier; obtained eof (full report at: "/home/ansupedia/Documents/pemrog/judgles/15/.metals/.reports/metals/2026-12-07/r_scala-toplevel-mtags_16-09-32-942.md")[0m
+2026.12.07 16:09:32 INFO  no build target found for /home/ansupedia/Documents/pemrog/judgles/15/Soal1.scala. Using presentation compiler with project's scala-library version: 3.3.8[0m
+Dec 07, 2026 4:09:33 PM org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+WARNING: Unmatched cancel notification for request id 31
+2026.12.07 16:09:32 INFO  expected identifier; obtained eof (full report at: "/home/ansupedia/Documents/pemrog/judgles/15/.metals/.reports/metals/2026-12-07/r_scala-toplevel-mtags_16-09-32-942.md")[0m
+2026.12.07 16:09:33 WARN  no build target for: /home/ansupedia/Documents/pemrog/judgles/15/Soal1.scala[0m
+2026.12.07 16:09:33 INFO  Running List(/home/ansupedia/.local/share/coursier/bin/scala-cli, setup-ide, /home/ansupedia/Documents/pemrog/judgles/15)[0m
+2026.12.07 16:09:34 INFO  Attempting to connect to the build server...[0m
+2026.12.07 16:09:34 INFO  Running BSP server List(/home/ansupedia/.local/share/coursier/bin/.scala-cli.aux, bsp, --json-options, /home/ansupedia/Documents/pemrog/judgles/15/.scala-build/ide-options-v2.json, --json-launcher-options, /home/ansupedia/Documents/pemrog/judgles/15/.scala-build/ide-launcher-options.json, --envs-file, /home/ansupedia/Documents/pemrog/judgles/15/.scala-build/ide-envs.json, /home/ansupedia/Documents/pemrog/judgles/15)[0m
+2026.12.07 16:09:33 INFO  Tracing is disabled for protocol BSP. To enable tracing of incoming and outgoing JSON messages, create an empty file at /home/ansupedia/Documents/pemrog/judgles/15/.metals/bsp.trace.json or /home/ansupedia/.cache/metals/bsp.trace.json[0m
+2026.12.07 16:09:35 INFO  no build target found for /home/ansupedia/Documents/pemrog/judgles/15/Soal1.scala. Using presentation compiler with project's scala-library version: 3.3.8[0m
+2026.12.07 16:09:35 INFO  no build target found for /home/ansupedia/Documents/pemrog/judgles/15/Soal1.scala. Using presentation compiler with project's scala-library version: 3.3.8[0m
+2026.12.07 16:09:35 INFO  no build target found for /home/ansupedia/Documents/pemrog/judgles/15/Soal1.scala. Using presentation compiler with project's scala-library version: 3.3.8[0m
+2026.12.07 16:09:35 INFO  no build target found for /home/ansupedia/Documents/pemrog/judgles/15/Soal1.scala. Using presentation compiler with project's scala-library version: 3.3.8[0m
+2026.12.07 16:09:36 INFO  BSP server: Starting compilation server[0m
+2026.12.07 16:09:35 INFO  no build target found for /home/ansupedia/Documents/pemrog/judgles/15/Soal1.scala. Using presentation compiler with project's scala-library version: 3.3.8[0m
+2026.12.07 16:09:36 INFO  no build target found for /home/ansupedia/Documents/pemrog/judgles/15/Soal1.scala. Using presentation compiler with project's scala-library version: 3.3.8[0m
+2026.12.07 16:09:36 INFO  no build target found for /home/ansupedia/Documents/pemrog/judgles/15/Soal1.scala. Using presentation compiler with project's scala-library version: 3.3.8[0m
+Dec 07, 2026 4:09:36 PM org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+WARNING: Unmatched cancel notification for request id 47
+2026.12.07 16:09:36 INFO  no build target found for /home/ansupedia/Documents/pemrog/judgles/15/Soal1.scala. Using presentation compiler with project's scala-library version: 3.3.8[0m
+2026.12.07 16:09:36 INFO  no build target found for /home/ansupedia/Documents/pemrog/judgles/15/Soal1.scala. Using presentation compiler with project's scala-library version: 3.3.8[0m
+2026.12.07 16:09:36 INFO  no build target found for /home/ansupedia/Documents/pemrog/judgles/15/Soal1.scala. Using presentation compiler with project's scala-library version: 3.3.8[0m
+2026.12.07 16:09:36 INFO  no build target found for /home/ansupedia/Documents/pemrog/judgles/15/Soal1.scala. Using presentation compiler with project's scala-library version: 3.3.8[0m
+2026.12.07 16:09:36 INFO  no build target found for /home/ansupedia/Documents/pemrog/judgles/15/Soal1.scala. Using presentation compiler with project's scala-library version: 3.3.8[0m
+2026.12.07 16:09:37 INFO  no build target found for /home/ansupedia/Documents/pemrog/judgles/15/Soal1.scala. Using presentation compiler with project's scala-library version: 3.3.8[0m
+2026.12.07 16:09:37 INFO  no build target found for /home/ansupedia/Documents/pemrog/judgles/15/Soal1.scala. Using presentation compiler with project's scala-library version: 3.3.8[0m
+Dec 07, 2026 4:09:38 PM org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+WARNING: Unmatched cancel notification for request id 62
+2026.12.07 16:09:37 INFO  no build target found for /home/ansupedia/Documents/pemrog/judgles/15/Soal1.scala. Using presentation compiler with project's scala-library version: 3.3.8[0m
+2026.12.07 16:09:37 INFO  no build target found for /home/ansupedia/Documents/pemrog/judgles/15/Soal1.scala. Using presentation compiler with project's scala-library version: 3.3.8[0m
+2026.12.07 16:09:39 INFO  no build target found for /home/ansupedia/Documents/pemrog/judgles/15/Soal1.scala. Using presentation compiler with project's scala-library version: 3.3.8[0m
+2026.12.07 16:09:39 INFO  no build target found for /home/ansupedia/Documents/pemrog/judgles/15/Soal1.scala. Using presentation compiler with project's scala-library version: 3.3.8[0m
+2026.12.07 16:09:39 INFO  no build target found for /home/ansupedia/Documents/pemrog/judgles/15/Soal1.scala. Using presentation compiler with project's scala-library version: 3.3.8[0m
+2026.12.07 16:09:39 INFO  no build target found for /home/ansupedia/Documents/pemrog/judgles/15/Soal1.scala. Using presentation compiler with project's scala-library version: 3.3.8[0m
+2026.12.07 16:10:52 INFO  no build target found for /home/ansupedia/Documents/pemrog/judgles/15/Soal1.scala. Using presentation compiler with project's scala-library version: 3.3.8[0m
+2026.12.07 16:10:52 ERROR Timeout waiting for 'build/initialize' response[0m
+2026.12.07 16:10:52 WARN  Retrying connection to the build server scala-cli[0m
+2026.12.07 16:10:52 INFO  Running BSP server List(/home/ansupedia/.local/share/coursier/bin/.scala-cli.aux, bsp, --json-options, /home/ansupedia/Documents/pemrog/judgles/15/.scala-build/ide-options-v2.json, --json-launcher-options, /home/ansupedia/Documents/pemrog/judgles/15/.scala-build/ide-launcher-options.json, --envs-file, /home/ansupedia/Documents/pemrog/judgles/15/.scala-build/ide-envs.json, /home/ansupedia/Documents/pemrog/judgles/15)[0m
+2026.12.07 16:10:52 INFO  Tracing is disabled for protocol BSP. To enable tracing of incoming and outgoing JSON messages, create an empty file at /home/ansupedia/Documents/pemrog/judgles/15/.metals/bsp.trace.json or /home/ansupedia/.cache/metals/bsp.trace.json[0m
+2026.12.07 16:11:58 ERROR Timeout waiting for 'build/initialize' response[0m
+2026.12.07 16:11:58 WARN  Retrying connection to the build server scala-cli[0m
+2026.12.07 16:11:58 INFO  Running BSP server List(/home/ansupedia/.local/share/coursier/bin/.scala-cli.aux, bsp, --json-options, /home/ansupedia/Documents/pemrog/judgles/15/.scala-build/ide-options-v2.json, --json-launcher-options, /home/ansupedia/Documents/pemrog/judgles/15/.scala-build/ide-launcher-options.json, --envs-file, /home/ansupedia/Documents/pemrog/judgles/15/.scala-build/ide-envs.json, /home/ansupedia/Documents/pemrog/judgles/15)[0m
+2026.12.07 16:11:59 INFO  Tracing is disabled for protocol BSP. To enable tracing of incoming and outgoing JSON messages, create an empty file at /home/ansupedia/Documents/pemrog/judgles/15/.metals/bsp.trace.json or /home/ansupedia/.cache/metals/bsp.trace.json[0m
+2026.12.07 16:12:01 INFO  no build target found for /home/ansupedia/Documents/pemrog/judgles/15/Soal1.scala. Using presentation compiler with project's scala-library version: 3.3.8[0m
+2026.12.07 16:12:01 INFO  no build target found for /home/ansupedia/Documents/pemrog/judgles/15/Soal1.scala. Using presentation compiler with project's scala-library version: 3.3.8[0m
+2026.12.07 16:12:01 INFO  no build target found for /home/ansupedia/Documents/pemrog/judgles/15/Soal1.scala. Using presentation compiler with project's scala-library version: 3.3.8[0m
+2026.12.07 16:12:09 INFO  time: Connected to build server in 2m35s[0m
+2026.12.07 16:12:09 INFO  Connected to Build server: scala-cli v1.18.0[0m
+2026.12.07 16:12:10 INFO  time: Imported build in 0.87s[0m
+2026.12.07 16:12:11 INFO  Shut down connection with build server.[0m
+2026.12.07 16:12:43 INFO  Started: Metals version 1.6.9 in folders '/home/ansupedia/Documents/pemrog/judgles/15' for client Visual Studio Code 1.146.0.[0m
+2026.12.07 16:12:43 INFO  time: initialize in 0.24s[0m
+2026.12.07 16:14:53 INFO  Started: Metals version 1.6.9 in folders '/home/ansupedia/Documents/pemrog/judgles/15' for client Visual Studio Code 1.146.0.[0m
+2026.12.07 16:14:53 INFO  Memory monitor started[0m
+2026.12.07 16:14:54 WARN  Using H2 2.5.250 which is newer than the version Flyway has been verified with. The latest verified version of H2 is 2.3.232.[0m
+2026.12.07 16:14:54 INFO  no build target found for /home/ansupedia/Documents/pemrog/judgles/15/Soal1.scala. Using presentation compiler with project's scala-library version: 3.3.8[0m
+Dec 07, 2026 4:14:56 PM org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+WARNING: Unmatched cancel notification for request id 2
+2026.12.07 16:14:56 INFO  no build target found for /home/ansupedia/Documents/pemrog/judgles/15/Soal1.scala. Using presentation compiler with project's scala-library version: 3.3.8[0m
+2026.12.07 16:14:56 INFO  no build target found for /home/ansupedia/Documents/pemrog/judgles/15/Soal1.scala. Using presentation compiler with project's scala-library version: 3.3.8[0m
+2026.12.07 16:14:56 INFO  no build target found for /home/ansupedia/Documents/pemrog/judgles/15/Soal1.scala. Using presentation compiler with project's scala-library version: 3.3.8[0m
+2026.12.07 16:14:57 INFO  Attempting to connect to the build server...[0m
+Dec 07, 2026 4:14:57 PM org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+WARNING: Unmatched cancel notification for request id 6
+2026.12.07 16:14:57 INFO  no build target found for /home/ansupedia/Documents/pemrog/judgles/15/Soal1.scala. Using presentation compiler with project's scala-library version: 3.3.8[0m
+2026.12.07 16:14:57 INFO  Running BSP server List(/home/ansupedia/.cache/coursier/arc/https/github.com/scala/scala3/releases/download/3.10.0/scala3-3.10.0-x86_64-pc-linux.tar.gz/scala3-3.10.0-x86_64-pc-linux/libexec/scala-cli, --cli-default-scala-version, 3.10.0, --repository, file:///home/ansupedia/.cache/coursier/arc/https/github.com/scala/scala3/releases/download/3.10.0/scala3-3.10.0-x86_64-pc-linux.tar.gz/scala3-3.10.0-x86_64-pc-linux/maven2, --prog-name, scala, --skip-cli-updates, bsp, --json-options, /home/ansupedia/Documents/pemrog/judgles/15/.scala-build/ide-options-v2.json, --json-launcher-options, /home/ansupedia/Documents/pemrog/judgles/15/.scala-build/ide-launcher-options.json, --envs-file, /home/ansupedia/Documents/pemrog/judgles/15/.scala-build/ide-envs.json, /home/ansupedia/Documents/pemrog/judgles/15/Soal1.scala)[0m
+2026.12.07 16:14:56 INFO  no build target found for /home/ansupedia/Documents/pemrog/judgles/15/Soal1.scala. Using presentation compiler with project's scala-library version: 3.3.8[0m
+2026.12.07 16:14:57 INFO  Tracing is disabled for protocol BSP. To enable tracing of incoming and outgoing JSON messages, create an empty file at /home/ansupedia/Documents/pemrog/judgles/15/.metals/bsp.trace.json or /home/ansupedia/.cache/metals/bsp.trace.json[0m
+2026.12.07 16:14:56 INFO  no build target found for /home/ansupedia/Documents/pemrog/judgles/15/Soal1.scala. Using presentation compiler with project's scala-library version: 3.3.8[0m
+Dec 07, 2026 4:14:57 PM org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+WARNING: Unmatched cancel notification for request id 8
+2026.12.07 16:14:56 INFO  no build target found for /home/ansupedia/Documents/pemrog/judgles/15/Soal1.scala. Using presentation compiler with project's scala-library version: 3.3.8[0m
+2026.12.07 16:14:56 INFO  no build target found for /home/ansupedia/Documents/pemrog/judgles/15/Soal1.scala. Using presentation compiler with project's scala-library version: 3.3.8[0m
+2026.12.07 16:14:56 INFO  no build target found for /home/ansupedia/Documents/pemrog/judgles/15/Soal1.scala. Using presentation compiler with project's scala-library version: 3.3.8[0m
+2026.12.07 16:14:58 INFO  no build target found for /home/ansupedia/Documents/pemrog/judgles/15/Soal1.scala. Using presentation compiler with project's scala-library version: 3.3.8[0m
+2026.12.07 16:14:58 INFO  no build target found for /home/ansupedia/Documents/pemrog/judgles/15/Soal1.scala. Using presentation compiler with project's scala-library version: 3.3.8[0m
+2026.12.07 16:14:58 INFO  no build target found for /home/ansupedia/Documents/pemrog/judgles/15/Soal1.scala. Using presentation compiler with project's scala-library version: 3.3.8[0m
+2026.12.07 16:14:58 INFO  no build target found for /home/ansupedia/Documents/pemrog/judgles/15/Soal1.scala. Using presentation compiler with project's scala-library version: 3.3.8[0m
+2026.12.07 16:14:58 INFO  no build target found for /home/ansupedia/Documents/pemrog/judgles/15/Soal1.scala. Using presentation compiler with project's scala-library version: 3.3.8[0m
+2026.12.07 16:14:58 INFO  no build target found for /home/ansupedia/Documents/pemrog/judgles/15/Soal1.scala. Using presentation compiler with project's scala-library version: 3.3.8[0m
+2026.12.07 16:14:58 INFO  no build target found for /home/ansupedia/Documents/pemrog/judgles/15/Soal1.scala. Using presentation compiler with project's scala-library version: 3.3.8[0m
+Dec 07, 2026 4:14:58 PM org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+WARNING: Unmatched cancel notification for request id 3
+Dec 07, 2026 4:14:58 PM org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+WARNING: Unmatched cancel notification for request id 1
+Dec 07, 2026 4:14:58 PM org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+WARNING: Unmatched cancel notification for request id 22
+Dec 07, 2026 4:14:58 PM org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+WARNING: Unmatched cancel notification for request id 23
+2026.12.07 16:14:58 INFO  no build target found for /home/ansupedia/Documents/pemrog/judgles/15/Soal1.scala. Using presentation compiler with project's scala-library version: 3.3.8[0m
+2026.12.07 16:14:58 INFO  no build target found for /home/ansupedia/Documents/pemrog/judgles/15/Soal1.scala. Using presentation compiler with project's scala-library version: 3.3.8[0m
+2026.12.07 16:14:58 INFO  no build target found for /home/ansupedia/Documents/pemrog/judgles/15/Soal1.scala. Using presentation compiler with project's scala-library version: 3.3.8[0m
+Dec 07, 2026 4:14:59 PM org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+WARNING: Unmatched cancel notification for request id 27
+2026.12.07 16:14:59 INFO  no build target found for /home/ansupedia/Documents/pemrog/judgles/15/Soal1.scala. Using presentation compiler with project's scala-library version: 3.3.8[0m
+Dec 07, 2026 4:14:59 PM org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+WARNING: Unmatched cancel notification for request id 30
+2026.12.07 16:14:59 WARN  Dec 07, 2026 4:14:59 PM org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+WARNING: Unmatched cancel notification for request id 31
+no build target for: /home/ansupedia/Documents/pemrog/judgles/15/Soal1.scala[0m
+2026.12.07 16:14:59 INFO  no build target found for /home/ansupedia/Documents/pemrog/judgles/15/Soal1.scala. Using presentation compiler with project's scala-library version: 3.3.8[0m
+2026.12.07 16:14:59 INFO  no build target found for /home/ansupedia/Documents/pemrog/judgles/15/Soal1.scala. Using presentation compiler with project's scala-library version: 3.3.8[0m
+2026.12.07 16:14:59 INFO  no build target found for /home/ansupedia/Documents/pemrog/judgles/15/Soal1.scala. Using presentation compiler with project's scala-library version: 3.3.8[0m
+2026.12.07 16:14:59 INFO  no build target found for /home/ansupedia/Documents/pemrog/judgles/15/Soal1.scala. Using presentation compiler with project's scala-library version: 3.3.8[0m
+Dec 07, 2026 4:14:59 PM org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+WARNING: Unmatched cancel notification for request id 34
+2026.12.07 16:14:59 INFO  time: Connected to build server in 2.48s[0m
+Dec 07, 2026 4:14:59 PM org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+WARNING: Unmatched cancel notification for request id 38
+2026.12.07 16:14:59 INFO  Connected to Build server: scala v1.17.1[0m
+2026.12.07 16:14:59 INFO  no build target found for /home/ansupedia/Documents/pemrog/judgles/15/Soal1.scala. Using presentation compiler with project's scala-library version: 3.3.8[0m
+2026.12.07 16:14:59 WARN  no build target for: /home/ansupedia/Documents/pemrog/judgles/15/Soal1.scala[0m
+2026.12.07 16:14:59 INFO  no build target found for /home/ansupedia/Documents/pemrog/judgles/15/Soal1.scala. Using presentation compiler with project's scala-library version: 3.3.8[0m
+2026.12.07 16:15:00 INFO  no build target found for /home/ansupedia/Documents/pemrog/judgles/15/Soal1.scala. Using presentation compiler with project's scala-library version: 3.3.8[0m
+2026.12.07 16:15:00 INFO  no build target found for /home/ansupedia/Documents/pemrog/judgles/15/Soal1.scala. Using presentation compiler with project's scala-library version: 3.3.8[0m
+Dec 07, 2026 4:15:00 PM org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+WARNING: Unmatched cancel notification for request id 42
+2026.12.07 16:15:00 INFO  no build target found for /home/ansupedia/Documents/pemrog/judgles/15/Soal1.scala. Using presentation compiler with project's scala-library version: 3.3.8[0m
+Dec 07, 2026 4:15:00 PM org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+WARNING: Unmatched cancel notification for request id 45
+Dec 07, 2026 4:15:00 PM org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+WARNING: Unmatched cancel notification for request id 49
+Dec 07, 2026 4:15:00 PM org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+WARNING: Unmatched cancel notification for request id 50
+Dec 07, 2026 4:15:00 PM org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+WARNING: Unmatched cancel notification for request id 46
+2026.12.07 16:15:00 INFO  no build target found for /home/ansupedia/Documents/pemrog/judgles/15/Soal1.scala. Using presentation compiler with project's scala-library version: 3.3.8[0m
+2026.12.07 16:15:00 INFO  compiling 15_c17bc2600e-7190b55e29 (1 scala source)[0m
+2026.12.07 16:15:00 INFO  no build target found for /home/ansupedia/Documents/pemrog/judgles/15/Soal1.scala. Using presentation compiler with project's scala-library version: 3.3.8[0m
+Dec 07, 2026 4:15:00 PM org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+WARNING: Unmatched cancel notification for request id 51
+2026.12.07 16:15:00 INFO  no build target found for /home/ansupedia/Documents/pemrog/judgles/15/Soal1.scala. Using presentation compiler with project's scala-library version: 3.3.8[0m
+2026.12.07 16:15:01 INFO  time: Imported build in 1.14s[0m
+2026.12.07 16:15:00 INFO  no build target found for /home/ansupedia/Documents/pemrog/judgles/15/Soal1.scala. Using presentation compiler with project's scala-library version: 3.3.8[0m
+2026.12.07 16:15:01 INFO  no build target found for /home/ansupedia/Documents/pemrog/judgles/15/Soal1.scala. Using presentation compiler with project's scala-library version: 3.3.8[0m
+2026.12.07 16:15:01 INFO  no build target found for /home/ansupedia/Documents/pemrog/judgles/15/Soal1.scala. Using presentation compiler with project's scala-library version: 3.3.8[0m
+2026.12.07 16:15:01 INFO  no build target found for /home/ansupedia/Documents/pemrog/judgles/15/Soal1.scala. Using presentation compiler with project's scala-library version: 3.3.8[0m
+2026.12.07 16:15:01 INFO  no build target found for /home/ansupedia/Documents/pemrog/judgles/15/Soal1.scala. Using presentation compiler with project's scala-library version: 3.3.8[0m
+2026.12.07 16:15:01 INFO  no build target found for /home/ansupedia/Documents/pemrog/judgles/15/Soal1.scala. Using presentation compiler with project's scala-library version: 3.3.8[0m
+2026.12.07 16:15:01 INFO  no build target found for /home/ansupedia/Documents/pemrog/judgles/15/Soal1.scala. Using presentation compiler with project's scala-library version: 3.3.8[0m
+2026.12.07 16:15:02 INFO  no build target found for /home/ansupedia/Documents/pemrog/judgles/15/Soal1.scala. Using presentation compiler with project's scala-library version: 3.3.8[0m
+2026.12.07 16:15:02 INFO  no build target found for /home/ansupedia/Documents/pemrog/judgles/15/Soal1.scala. Using presentation compiler with project's scala-library version: 3.3.8[0m
+2026.12.07 16:15:02 INFO  no build target found for /home/ansupedia/Documents/pemrog/judgles/15/Soal1.scala. Using presentation compiler with project's scala-library version: 3.3.8[0m
+Dec 07, 2026 4:15:02 PM org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+WARNING: Unmatched cancel notification for request id 67
+2026.12.07 16:15:02 INFO  no build target found for /home/ansupedia/Documents/pemrog/judgles/15/Soal1.scala. Using presentation compiler with project's scala-library version: 3.3.8[0m
+2026.12.07 16:15:02 INFO  no build target found for /home/ansupedia/Documents/pemrog/judgles/15/Soal1.scala. Using presentation compiler with project's scala-library version: 3.3.8[0m
+2026.12.07 16:15:02 INFO  no build target found for /home/ansupedia/Documents/pemrog/judgles/15/Soal1.scala. Using presentation compiler with project's scala-library version: 3.3.8[0m
+2026.12.07 16:15:03 INFO  no build target found for /home/ansupedia/Documents/pemrog/judgles/15/Soal1.scala. Using presentation compiler with project's scala-library version: 3.3.8[0m
+2026.12.07 16:15:03 WARN  no build target for: /home/ansupedia/Documents/pemrog/judgles/15/Soal1.scala[0m
+2026.12.07 16:15:03 INFO  no build target found for /home/ansupedia/Documents/pemrog/judgles/15/Soal1.scala. Using presentation compiler with project's scala-library version: 3.3.8[0m
+2026.12.07 16:15:03 INFO  no build target found for /home/ansupedia/Documents/pemrog/judgles/15/Soal1.scala. Using presentation compiler with project's scala-library version: 3.3.8[0m
+2026.12.07 16:15:03 INFO  no build target found for /home/ansupedia/Documents/pemrog/judgles/15/Soal1.scala. Using presentation compiler with project's scala-library version: 3.3.8[0m
+2026.12.07 16:15:03 INFO  no build target found for /home/ansupedia/Documents/pemrog/judgles/15/Soal1.scala. Using presentation compiler with project's scala-library version: 3.3.8[0m
+2026.12.07 16:15:03 INFO  no build target found for /home/ansupedia/Documents/pemrog/judgles/15/Soal1.scala. Using presentation compiler with project's scala-library version: 3.3.8[0m
+2026.12.07 16:15:04 INFO  compiling 15_c17bc2600e-7190b55e29 (1 scala source)[0m
+2026.12.07 16:15:05 WARN  no build target for: /home/ansupedia/Documents/pemrog/judgles/15/Soal1.scala[0m
+2026.12.07 16:15:06 INFO  no build target found for /home/ansupedia/Documents/pemrog/judgles/15/Soal1.scala. Using presentation compiler with project's scala-library version: 3.3.8[0m
+2026.12.07 16:15:06 INFO  no build target found for /home/ansupedia/Documents/pemrog/judgles/15/Soal1.scala. Using presentation compiler with project's scala-library version: 3.3.8[0m
+2026.12.07 16:15:06 INFO  no build target found for /home/ansupedia/Documents/pemrog/judgles/15/Soal1.scala. Using presentation compiler with project's scala-library version: 3.3.8[0m
+2026.12.07 16:15:06 INFO  no build target found for /home/ansupedia/Documents/pemrog/judgles/15/Soal1.scala. Using presentation compiler with project's scala-library version: 3.3.8[0m
+2026.12.07 16:15:06 INFO  no build target found for /home/ansupedia/Documents/pemrog/judgles/15/Soal1.scala. Using presentation compiler with project's scala-library version: 3.3.8[0m
+2026.12.07 16:15:07 INFO  no build target found for /home/ansupedia/Documents/pemrog/judgles/15/Soal1.scala. Using presentation compiler with project's scala-library version: 3.3.8[0m
+2026.12.07 16:15:08 INFO  no build target found for /home/ansupedia/Documents/pemrog/judgles/15/Soal1.scala. Using presentation compiler with project's scala-library version: 3.3.8[0m
+2026.12.07 16:15:08 INFO  no build target found for /home/ansupedia/Documents/pemrog/judgles/15/Soal1.scala. Using presentation compiler with project's scala-library version: 3.3.8[0m
+2026.12.07 16:15:08 INFO  no build target found for /home/ansupedia/Documents/pemrog/judgles/15/Soal1.scala. Using presentation compiler with project's scala-library version: 3.3.8[0m
+2026.12.07 16:15:08 INFO  no build target found for /home/ansupedia/Documents/pemrog/judgles/15/Soal1.scala. Using presentation compiler with project's scala-library version: 3.3.8[0m
+2026.12.07 16:15:09 INFO  no build target found for /home/ansupedia/Documents/pemrog/judgles/15/Soal1.scala. Using presentation compiler with project's scala-library version: 3.3.8[0m
+2026.12.07 16:15:09 INFO  no build target found for /home/ansupedia/Documents/pemrog/judgles/15/Soal1.scala. Using presentation compiler with project's scala-library version: 3.3.8[0m
+2026.12.07 16:15:10 INFO  no build target found for /home/ansupedia/Documents/pemrog/judgles/15/Soal1.scala. Using presentation compiler with project's scala-library version: 3.3.8[0m
+2026.12.07 16:15:10 INFO  no build target found for /home/ansupedia/Documents/pemrog/judgles/15/Soal1.scala. Using presentation compiler with project's scala-library version: 3.3.8[0m
+2026.12.07 16:15:11 WARN  no build target for: /home/ansupedia/Documents/pemrog/judgles/15/Soal1.scala[0m
+2026.12.07 16:15:10 INFO  no build target found for /home/ansupedia/Documents/pemrog/judgles/15/Soal1.scala. Using presentation compiler with project's scala-library version: 3.3.8[0m
+Dec 07, 2026 4:15:11 PM org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+WARNING: Unmatched cancel notification for request id 101
+2026.12.07 16:15:11 INFO  no build target found for /home/ansupedia/Documents/pemrog/judgles/15/Soal1.scala. Using presentation compiler with project's scala-library version: 3.3.8[0m
+2026.12.07 16:15:11 INFO  no build target found for /home/ansupedia/Documents/pemrog/judgles/15/Soal1.scala. Using presentation compiler with project's scala-library version: 3.3.8[0m
+2026.12.07 16:15:11 INFO  no build target found for /home/ansupedia/Documents/pemrog/judgles/15/Soal1.scala. Using presentation compiler with project's scala-library version: 3.3.8[0m
+2026.12.07 16:15:12 INFO  no build target found for /home/ansupedia/Documents/pemrog/judgles/15/Soal1.scala. Using presentation compiler with project's scala-library version: 3.3.8[0m
+Dec 07, 2026 4:15:13 PM org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+WARNING: Unmatched cancel notification for request id 102
+2026.12.07 16:15:13 INFO  no build target found for /home/ansupedia/Documents/pemrog/judgles/15/Soal1.scala. Using presentation compiler with project's scala-library version: 3.3.8[0m
+2026.12.07 16:15:13Dec 07, 2026 4:15:13 PM org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+WARNING: Unmatched cancel notification for request id 109
+ INFO  no build target found for /home/ansupedia/Documents/pemrog/judgles/15/Soal1.scala. Using presentation compiler with project's scala-library version: 3.3.8[0m
+2026.12.07 16:15:13 INFO  no build target found for /home/ansupedia/Documents/pemrog/judgles/15/Soal1.scala. Using presentation compiler with project's scala-library version: 3.3.8[0m
+2026.12.07 16:15:13 INFO  no build target found for /home/ansupedia/Documents/pemrog/judgles/15/Soal1.scala. Using presentation compiler with project's scala-library version: 3.3.8[0m
+2026.12.07 16:15:13 INFO  no build target found for /home/ansupedia/Documents/pemrog/judgles/15/Soal1.scala. Using presentation compiler with project's scala-library version: 3.3.8[0m
+Dec 07, 2026 4:15:13 PM org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+WARNING: Unmatched cancel notification for request id 111
+2026.12.07 16:15:13 INFO  no build target found for /home/ansupedia/Documents/pemrog/judgles/15/Soal1.scala. Using presentation compiler with project's scala-library version: 3.3.8[0m
+Dec 07, 2026 4:15:14 PM org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+WARNING: Unmatched cancel notification for request id 117
+2026.12.07 16:15:13 INFO  no build target found for /home/ansupedia/Documents/pemrog/judgles/15/Soal1.scala. Using presentation compiler with project's scala-library version: 3.3.8[0m
+2026.12.07 16:15:13 INFO  no build target found for /home/ansupedia/Documents/pemrog/judgles/15/Soal1.scala. Using presentation compiler with project's scala-library version: 3.3.8[0m
+2026.12.07 16:15:14 INFO  no build target found for /home/ansupedia/Documents/pemrog/judgles/15/Soal1.scala. Using presentation compiler with project's scala-library version: 3.3.8[0m
+2026.12.07 16:15:15 INFO  compiling 15_c17bc2600e-7190b55e29 (1 scala source)[0m
+2026.12.07 16:15:16 INFO  time: compiled 15_c17bc2600e-7190b55e29 in 1.38s[0m
+Dec 07, 2026 4:15:17 PM org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+WARNING: Unmatched cancel notification for request id 121
+2026.12.07 16:15:18 INFO  compiling 15_c17bc2600e-7190b55e29 (1 scala source)[0m
+2026.12.07 16:15:18 INFO  time: compiled 15_c17bc2600e-7190b55e29 in 0.51s[0m
+2026.12.07 16:15:20 WARN  Using H2 2.5.250 which is newer than the version Flyway has been verified with. The latest verified version of H2 is 2.3.232.[0m
+2026.12.07 16:15:20 INFO  time: indexed workspace in 20s[0m
+2026.12.07 16:15:21 INFO  compiling 15_c17bc2600e-7190b55e29 (1 scala source)[0m
+Dec 07, 2026 4:15:22 PM org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleNotification
+WARNING: Notification threw an exception: {
+  "jsonrpc": "2.0",
+  "method": "textDocument/didChange",
+  "params": {
+    "textDocument": {
+      "version": 77,
+      "uri": "file:///home/ansupedia/Documents/pemrog/judgles/15/Soal1.scala"
+    },
+    "contentChanges": [
+      {
+        "text": "\n\nobject Soal1{\n\n    def main(args: Array[String]) : Unit \u003d {\n        println(\"Anas\")\n    }\n}"
+      }
+    ]
+  }
+}
+java.lang.IllegalArgumentException: -1 is not a valid offset, allowed [0..93]
+	at scala.meta.internal.inputs.InternalInput.offsetToLineAndColumn(InternalInput.scala:52)
+	at scala.meta.internal.inputs.InternalInput.offsetToLineAndColumn$(InternalInput.scala:46)
+	at scala.meta.inputs.Input$VirtualFile.offsetToLineAndColumn(Input.scala:140)
+	at scala.meta.inputs.Position$Range.x$1$lzycompute(Position.scala:53)
+	at scala.meta.inputs.Position$Range.x$1(Position.scala:53)
+	at scala.meta.inputs.Position$Range.startLine$lzycompute(Position.scala:53)
+	at scala.meta.inputs.Position$Range.startLine(Position.scala:53)
+	at scala.meta.internal.mtags.ScalametaCommonEnrichments$XtensionMetaPosition.toLsp(ScalametaCommonEnrichments.scala:86)
+	at scala.meta.internal.parsing.TokenEditDistance$Diff.$anonfun$toRevised$8(TokenEditDistance.scala:311)
+	at scala.Option.flatMap(Option.scala:283)
+	at scala.meta.internal.parsing.TokenEditDistance$Diff.toRevised(TokenEditDistance.scala:242)
+	at scala.meta.internal.metals.Diagnostics.toFreshDiagnostic(Diagnostics.scala:400)
+	at scala.meta.internal.metals.Diagnostics.$anonfun$publishDiagnostics$2(Diagnostics.scala:350)
+	at scala.meta.internal.metals.Diagnostics.$anonfun$publishDiagnostics$2$adapted(Diagnostics.scala:349)
+	at scala.collection.IterableOnceOps.foreach(IterableOnce.scala:630)
+	at scala.collection.IterableOnceOps.foreach$(IterableOnce.scala:628)
+	at scala.collection.AbstractIterable.foreach(Iterable.scala:936)
+	at scala.meta.internal.metals.Diagnostics.publishDiagnostics(Diagnostics.scala:349)
+	at scala.meta.internal.metals.Diagnostics.publishDiagnostics(Diagnostics.scala:294)
+	at scala.meta.internal.metals.Diagnostics.didChange(Diagnostics.scala:187)
+	at scala.meta.internal.metals.MetalsLspService.didChange(MetalsLspService.scala:871)
+	at scala.meta.internal.metals.ProjectMetalsLspService.didChange(ProjectMetalsLspService.scala:346)
+	at scala.meta.internal.metals.WorkspaceLspService.didChange(WorkspaceLspService.scala:492)
+	at scala.meta.metals.lsp.DelegatingScalaService.didChange(DelegatingScalaService.scala:46)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:104)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:583)
+	at org.eclipse.lsp4j.jsonrpc.services.GenericEndpoint.lambda$recursiveFindRpcMethods$0(GenericEndpoint.java:65)
+	at org.eclipse.lsp4j.jsonrpc.services.GenericEndpoint.notify(GenericEndpoint.java:160)
+	at org.eclipse.lsp4j.jsonrpc.RemoteEndpoint.handleNotification(RemoteEndpoint.java:225)
+	at org.eclipse.lsp4j.jsonrpc.RemoteEndpoint.consume(RemoteEndpoint.java:192)
+	at org.eclipse.lsp4j.jsonrpc.json.StreamMessageProducer.handleMessage(StreamMessageProducer.java:189)
+	at org.eclipse.lsp4j.jsonrpc.json.StreamMessageProducer.listen(StreamMessageProducer.java:97)
+	at org.eclipse.lsp4j.jsonrpc.json.ConcurrentMessageProcessor.run(ConcurrentMessageProcessor.java:97)
+	at java.base/java.util.concurrent.Executors$RunnableAdapter.call(Executors.java:545)
+	at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:330)
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1090)
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:614)
+	at java.base/java.lang.Thread.run(Thread.java:1527)
+
+Dec 07, 2026 4:15:22 PM org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleNotification
+WARNING: Notification threw an exception: {
+  "jsonrpc": "2.0",
+  "method": "build/publishDiagnostics",
+  "params": {
+    "textDocument": {
+      "uri": "file:///home/ansupedia/Documents/pemrog/judgles/15/Soal1.scala"
+    },
+    "buildTarget": {
+      "uri": "file:/home/ansupedia/Documents/pemrog/judgles/15/.scala-build/?id\u003d15_c17bc2600e-7190b55e29"
+    },
+    "originId": "METALS-$64b29bb4-f35c-48b9-9ca5-a60d20a5a6e5",
+    "diagnostics": [
+      {
+        "range": {
+          "start": {
+            "line": 0,
+            "character": 7
+          },
+          "end": {
+            "line": 0,
+            "character": 12
+          }
+        },
+        "severity": 1,
+        "code": "6",
+        "source": "bloop",
+        "message": "Not found: Scala - did you mean Soal1?",
+        "data": {
+          "actions": []
+        }
+      }
+    ],
+    "reset": true
+  }
+}
+java.lang.IllegalArgumentException: -1 is not a valid offset, allowed [0..93]
+	at scala.meta.internal.inputs.InternalInput.offsetToLineAndColumn(InternalInput.scala:52)
+	at scala.meta.internal.inputs.InternalInput.offsetToLineAndColumn$(InternalInput.scala:46)
+	at scala.meta.inputs.Input$VirtualFile.offsetToLineAndColumn(Input.scala:140)
+	at scala.meta.inputs.Position$Range.x$1$lzycompute(Position.scala:53)
+	at scala.meta.inputs.Position$Range.x$1(Position.scala:53)
+	at scala.meta.inputs.Position$Range.startLine$lzycompute(Position.scala:53)
+	at scala.meta.inputs.Position$Range.startLine(Position.scala:53)
+	at scala.meta.internal.mtags.ScalametaCommonEnrichments$XtensionMetaPosition.toLsp(ScalametaCommonEnrichments.scala:86)
+	at scala.meta.internal.parsing.TokenEditDistance$Diff.$anonfun$toRevised$8(TokenEditDistance.scala:311)
+	at scala.Option.flatMap(Option.scala:283)
+	at scala.meta.internal.parsing.TokenEditDistance$Diff.toRevised(TokenEditDistance.scala:242)
+	at scala.meta.internal.metals.Diagnostics.toFreshDiagnostic(Diagnostics.scala:400)
+	at scala.meta.internal.metals.Diagnostics.$anonfun$publishDiagnostics$2(Diagnostics.scala:350)
+	at scala.meta.internal.metals.Diagnostics.$anonfun$publishDiagnostics$2$adapted(Diagnostics.scala:349)
+	at scala.collection.IterableOnceOps.foreach(IterableOnce.scala:630)
+	at scala.collection.IterableOnceOps.foreach$(IterableOnce.scala:628)
+	at scala.collection.AbstractIterable.foreach(Iterable.scala:936)
+	at scala.meta.internal.metals.Diagnostics.publishDiagnostics(Diagnostics.scala:349)
+	at scala.meta.internal.metals.Diagnostics.onPublishDiagnostics(Diagnostics.scala:260)
+	at scala.meta.internal.metals.Diagnostics.$anonfun$onBuildPublishDiagnostics$7(Diagnostics.scala:217)
+	at scala.Option$WithFilter.map(Option.scala:242)
+	at scala.meta.internal.metals.Diagnostics.onBuildPublishDiagnostics(Diagnostics.scala:195)
+	at scala.meta.internal.metals.clients.language.ForwardingMetalsBuildClient.onBuildPublishDiagnostics(ForwardingMetalsBuildClient.scala:159)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:104)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:583)
+	at org.eclipse.lsp4j.jsonrpc.services.GenericEndpoint.lambda$recursiveFindRpcMethods$0(GenericEndpoint.java:65)
+	at org.eclipse.lsp4j.jsonrpc.services.GenericEndpoint.notify(GenericEndpoint.java:160)
+	at org.eclipse.lsp4j.jsonrpc.RemoteEndpoint.handleNotification(RemoteEndpoint.java:225)
+	at org.eclipse.lsp4j.jsonrpc.RemoteEndpoint.consume(RemoteEndpoint.java:192)
+	at scala.meta.internal.metals.RequestMonitorImpl$$anon$1.consume(ServerLivenessMonitor.scala:41)
+	at org.eclipse.lsp4j.jsonrpc.json.StreamMessageProducer.handleMessage(StreamMessageProducer.java:189)
+	at org.eclipse.lsp4j.jsonrpc.json.StreamMessageProducer.listen(StreamMessageProducer.java:97)
+	at org.eclipse.lsp4j.jsonrpc.json.ConcurrentMessageProcessor.run(ConcurrentMessageProcessor.java:97)
+	at java.base/java.util.concurrent.Executors$RunnableAdapter.call(Executors.java:545)
+	at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:330)
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1090)
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:614)
+	at java.base/java.lang.Thread.run(Thread.java:1527)
+
+2026.12.07 16:15:21 INFO  time: compiled 15_c17bc2600e-7190b55e29 in 0.3s[0m
+Dec 07, 2026 4:15:23 PM org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleNotification
+WARNING: Notification threw an exception: {
+  "jsonrpc": "2.0",
+  "method": "textDocument/didChange",
+  "params": {
+    "textDocument": {
+      "version": 78,
+      "uri": "file:///home/ansupedia/Documents/pemrog/judgles/15/Soal1.scala"
+    },
+    "contentChanges": [
+      {
+        "text": "\n\nobject Soal1{\n    \n\n    def main(args: Array[String]) : Unit \u003d {\n        println(\"Anas\")\n    }\n}"
+      }
+    ]
+  }
+}
+java.lang.IllegalArgumentException: -1 is not a valid offset, allowed [0..98]
+	at scala.meta.internal.inputs.InternalInput.offsetToLineAndColumn(InternalInput.scala:52)
+	at scala.meta.internal.inputs.InternalInput.offsetToLineAndColumn$(InternalInput.scala:46)
+	at scala.meta.inputs.Input$VirtualFile.offsetToLineAndColumn(Input.scala:140)
+	at scala.meta.inputs.Position$Range.x$1$lzycompute(Position.scala:53)
+	at scala.meta.inputs.Position$Range.x$1(Position.scala:53)
+	at scala.meta.inputs.Position$Range.startLine$lzycompute(Position.scala:53)
+	at scala.meta.inputs.Position$Range.startLine(Position.scala:53)
+	at scala.meta.internal.mtags.ScalametaCommonEnrichments$XtensionMetaPosition.toLsp(ScalametaCommonEnrichments.scala:86)
+	at scala.meta.internal.parsing.TokenEditDistance$Diff.$anonfun$toRevised$8(TokenEditDistance.scala:311)
+	at scala.Option.flatMap(Option.scala:283)
+	at scala.meta.internal.parsing.TokenEditDistance$Diff.toRevised(TokenEditDistance.scala:242)
+	at scala.meta.internal.metals.Diagnostics.toFreshDiagnostic(Diagnostics.scala:400)
+	at scala.meta.internal.metals.Diagnostics.$anonfun$publishDiagnostics$2(Diagnostics.scala:350)
+	at scala.meta.internal.metals.Diagnostics.$anonfun$publishDiagnostics$2$adapted(Diagnostics.scala:349)
+	at scala.collection.IterableOnceOps.foreach(IterableOnce.scala:630)
+	at scala.collection.IterableOnceOps.foreach$(IterableOnce.scala:628)
+	at scala.collection.AbstractIterable.foreach(Iterable.scala:936)
+	at scala.meta.internal.metals.Diagnostics.publishDiagnostics(Diagnostics.scala:349)
+	at scala.meta.internal.metals.Diagnostics.publishDiagnostics(Diagnostics.scala:294)
+	at scala.meta.internal.metals.Diagnostics.didChange(Diagnostics.scala:187)
+	at scala.meta.internal.metals.MetalsLspService.didChange(MetalsLspService.scala:871)
+	at scala.meta.internal.metals.ProjectMetalsLspService.didChange(ProjectMetalsLspService.scala:346)
+	at scala.meta.internal.metals.WorkspaceLspService.didChange(WorkspaceLspService.scala:492)
+	at scala.meta.metals.lsp.DelegatingScalaService.didChange(DelegatingScalaService.scala:46)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:104)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:583)
+	at org.eclipse.lsp4j.jsonrpc.services.GenericEndpoint.lambda$recursiveFindRpcMethods$0(GenericEndpoint.java:65)
+	at org.eclipse.lsp4j.jsonrpc.services.GenericEndpoint.notify(GenericEndpoint.java:160)
+	at org.eclipse.lsp4j.jsonrpc.RemoteEndpoint.handleNotification(RemoteEndpoint.java:225)
+	at org.eclipse.lsp4j.jsonrpc.RemoteEndpoint.consume(RemoteEndpoint.java:192)
+	at org.eclipse.lsp4j.jsonrpc.json.StreamMessageProducer.handleMessage(StreamMessageProducer.java:189)
+	at org.eclipse.lsp4j.jsonrpc.json.StreamMessageProducer.listen(StreamMessageProducer.java:97)
+	at org.eclipse.lsp4j.jsonrpc.json.ConcurrentMessageProcessor.run(ConcurrentMessageProcessor.java:97)
+	at java.base/java.util.concurrent.Executors$RunnableAdapter.call(Executors.java:545)
+	at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:330)
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1090)
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:614)
+	at java.base/java.lang.Thread.run(Thread.java:1527)
+
+2026.12.07 16:15:23 INFO  compiling 15_c17bc2600e-7190b55e29 (1 scala source)[0m
+2026.12.07 16:15:27 INFO  time: compiled 15_c17bc2600e-7190b55e29 in 4.8s[0m
+2026.12.07 16:15:27 INFO  compiling 15_c17bc2600e-7190b55e29 (1 scala source)[0m
+2026.12.07 16:15:27 INFO  time: compiled 15_c17bc2600e-7190b55e29 in 0.31s[0m
+2026.12.07 16:15:34 INFO  compiling 15_c17bc2600e-7190b55e29 (1 scala source)[0m
+2026.12.07 16:15:34 INFO  time: compiled 15_c17bc2600e-7190b55e29 in 0.27s[0m
+2026.12.07 16:15:41 INFO  compiling 15_c17bc2600e-7190b55e29 (1 scala source)[0m
+2026.12.07 16:15:41 INFO  time: compiled 15_c17bc2600e-7190b55e29 in 0.81s[0m
+2026.12.07 16:15:51 INFO  compiling 15_c17bc2600e-7190b55e29 (1 scala source)[0m
+2026.12.07 16:15:51 INFO  time: compiled 15_c17bc2600e-7190b55e29 in 0.48s[0m
+2026.12.07 16:15:54 INFO  compiling 15_c17bc2600e-7190b55e29 (1 scala source)[0m
+2026.12.07 16:15:54 WARN  Could not load snapshot text for /home/ansupedia/Documents/pemrog/judgles/15/Soal1.scala[0m
+2026.12.07 16:15:54 INFO  time: compiled 15_c17bc2600e-7190b55e29 in 0.73s[0m
+Dec 07, 2026 4:16:04 PM org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+WARNING: Unmatched cancel notification for request id 438
+2026.12.07 16:16:11 INFO  compiling 15_c17bc2600e-7190b55e29 (1 scala source)[0m
+2026.12.07 16:16:11 INFO  time: compiled 15_c17bc2600e-7190b55e29 in 0.48s[0m
+2026.12.07 16:16:14 INFO  compiling 15_c17bc2600e-7190b55e29 (1 scala source)[0m
+2026.12.07 16:16:14 INFO  time: compiled 15_c17bc2600e-7190b55e29 in 0.28s[0m
+2026.12.07 16:16:20 INFO  compiling 15_c17bc2600e-7190b55e29 (1 scala source)[0m
+2026.12.07 16:16:22 INFO  time: compiled 15_c17bc2600e-7190b55e29 in 2.53s[0m
+Dec 07, 2026 4:16:23 PM org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+WARNING: Unmatched cancel notification for request id 641
+2026.12.07 16:16:28 INFO  compiling 15_c17bc2600e-7190b55e29 (1 scala source)[0m
+2026.12.07 16:16:28 INFO  time: compiled 15_c17bc2600e-7190b55e29 in 0.72s[0m
+2026.12.07 16:16:39 INFO  compiling 15_c17bc2600e-7190b55e29 (1 scala source)[0m
+2026.12.07 16:16:39 INFO  time: compiled 15_c17bc2600e-7190b55e29 in 0.21s[0m
+2026.12.07 16:16:41 INFO  compiling 15_c17bc2600e-7190b55e29 (1 scala source)[0m
+2026.12.07 16:16:41 INFO  time: compiled 15_c17bc2600e-7190b55e29 in 0.19s[0m
+2026.12.07 16:16:46 INFO  compiling 15_c17bc2600e-7190b55e29 (1 scala source)[0m
+2026.12.07 16:16:46 INFO  time: compiled 15_c17bc2600e-7190b55e29 in 0.82s[0m
+2026.12.07 16:16:54 INFO  compiling 15_c17bc2600e-7190b55e29 (1 scala source)[0m
+Dec 07, 2026 4:16:55 PM org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+WARNING: Unmatched cancel notification for request id 832
+2026.12.07 16:16:55 INFO  time: compiled 15_c17bc2600e-7190b55e29 in 1.41s[0m
+2026.12.07 16:16:56 INFO  compiling 15_c17bc2600e-7190b55e29 (1 scala source)[0m
+Dec 07, 2026 4:16:56 PM org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+WARNING: Unmatched cancel notification for request id 846
+Dec 07, 2026 4:16:56 PM org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+WARNING: Unmatched cancel notification for request id 847
+2026.12.07 16:16:56 WARN  Could not load snapshot text for /home/ansupedia/Documents/pemrog/judgles/15/Soal1.scala[0m
+2026.12.07 16:16:57 INFO  time: compiled 15_c17bc2600e-7190b55e29 in 1.07s[0m
+2026.12.07 16:16:57 INFO  compiling 15_c17bc2600e-7190b55e29 (1 scala source)[0m
+2026.12.07 16:16:58 INFO  time: compiled 15_c17bc2600e-7190b55e29 in 0.89s[0m
+2026.12.07 16:17:03 INFO  compiling 15_c17bc2600e-7190b55e29 (1 scala source)[0m
+2026.12.07 16:17:04 WARN  Could not load snapshot text for /home/ansupedia/Documents/pemrog/judgles/15/Soal1.scala[0m
+2026.12.07 16:17:03 INFO  time: compiled 15_c17bc2600e-7190b55e29 in 0.79s[0m
+Dec 07, 2026 4:17:04 PM org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+WARNING: Unmatched cancel notification for request id 937
+2026.12.07 16:17:07 INFO  compiling 15_c17bc2600e-7190b55e29 (1 scala source)[0m
+2026.12.07 16:17:08 INFO  time: compiled 15_c17bc2600e-7190b55e29 in 1.18s[0m
+2026.12.07 16:17:14 INFO  compiling 15_c17bc2600e-7190b55e29 (1 scala source)[0m
+2026.12.07 16:17:14 INFO  time: compiled 15_c17bc2600e-7190b55e29 in 0.94s[0m
+2026.12.07 16:18:03 INFO  compiling 15_c17bc2600e-7190b55e29 (1 scala source)[0m
+2026.12.07 16:18:03 INFO  time: compiled 15_c17bc2600e-7190b55e29 in 0.19s[0m
+2026.12.07 16:18:06 INFO  compiling 15_c17bc2600e-7190b55e29 (1 scala source)[0m
+2026.12.07 16:18:06 INFO  time: compiled 15_c17bc2600e-7190b55e29 in 0.18s[0m
+2026.12.07 16:18:08 INFO  compiling 15_c17bc2600e-7190b55e29 (1 scala source)[0m
+2026.12.07 16:18:08 INFO  time: compiled 15_c17bc2600e-7190b55e29 in 0.9s[0m
+Dec 07, 2026 4:18:15 PM org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+WARNING: Unmatched cancel notification for request id 1206
+2026.12.07 16:18:19 INFO  compiling 15_c17bc2600e-7190b55e29 (1 scala source)[0m
+2026.12.07 16:18:20 INFO  time: compiled 15_c17bc2600e-7190b55e29 in 1.28s[0m
+Dec 07, 2026 4:18:20 PM org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+WARNING: Unmatched cancel notification for request id 1276
+2026.12.07 16:18:23 INFO  compiling 15_c17bc2600e-7190b55e29 (1 scala source)[0m
+2026.12.07 16:18:24 WARN  Could not load snapshot text for /home/ansupedia/Documents/pemrog/judgles/15/Soal1.scala[0m
+2026.12.07 16:18:23 INFO  time: compiled 15_c17bc2600e-7190b55e29 in 0.74s[0m
+2026.12.07 16:18:26 INFO  compiling 15_c17bc2600e-7190b55e29 (1 scala source)[0m
+Dec 07, 2026 4:18:27 PM org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+WARNING: Unmatched cancel notification for request id 1357
+2026.12.07 16:18:27Dec 07, 2026 4:18:27 PM org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+WARNING: Unmatched cancel notification for request id 1362
+ INFO  time: compiled 15_c17bc2600e-7190b55e29 in 1.11s[0m
+Dec 07, 2026 4:18:28 PM org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+WARNING: Unmatched cancel notification for request id 1387
+Dec 07, 2026 4:18:29 PM org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+WARNING: Unmatched cancel notification for request id 1414
+2026.12.07 16:18:31 INFO  compiling 15_c17bc2600e-7190b55e29 (1 scala source)[0m
+2026.12.07 16:18:31 INFO  time: compiled 15_c17bc2600e-7190b55e29 in 0.58s[0m
+2026.12.07 16:18:46 INFO  compiling 15_c17bc2600e-7190b55e29 (1 scala source)[0m
+2026.12.07 16:18:46 INFO  time: compiled 15_c17bc2600e-7190b55e29 in 0.2s[0m
+2026.12.07 16:18:50 INFO  compiling 15_c17bc2600e-7190b55e29 (1 scala source)[0m
+2026.12.07 16:18:50 INFO  time: compiled 15_c17bc2600e-7190b55e29 in 0.21s[0m
+2026.12.07 16:18:55 INFO  compiling 15_c17bc2600e-7190b55e29 (1 scala source)[0m
+2026.12.07 16:18:55 INFO  time: compiled 15_c17bc2600e-7190b55e29 in 0.39s[0m
+2026.12.07 16:18:56 INFO  compiling 15_c17bc2600e-7190b55e29 (1 scala source)[0m
+2026.12.07 16:18:56 INFO  time: compiled 15_c17bc2600e-7190b55e29 in 0.25s[0m
+2026.12.07 16:19:03 INFO  compiling 15_c17bc2600e-7190b55e29 (1 scala source)[0m
+2026.12.07 16:19:03 INFO  time: compiled 15_c17bc2600e-7190b55e29 in 0.27s[0m
+2026.12.07 16:19:13 INFO  compiling 15_c17bc2600e-7190b55e29 (1 scala source)[0m
+2026.12.07 16:19:13 INFO  time: compiled 15_c17bc2600e-7190b55e29 in 0.46s[0m
+2026.12.07 16:19:14 INFO  compiling 15_c17bc2600e-7190b55e29 (1 scala source)[0m
+2026.12.07 16:19:14 INFO  time: compiled 15_c17bc2600e-7190b55e29 in 0.21s[0m
+2026.12.07 16:19:18 INFO  compiling 15_c17bc2600e-7190b55e29 (1 scala source)[0m
+2026.12.07 16:19:18 INFO  time: compiled 15_c17bc2600e-7190b55e29 in 0.19s[0m
+2026.12.07 16:19:26 INFO  compiling 15_c17bc2600e-7190b55e29 (1 scala source)[0m
+2026.12.07 16:19:26 INFO  time: compiled 15_c17bc2600e-7190b55e29 in 0.31s[0m
+2026.12.07 16:19:30 INFO  compiling 15_c17bc2600e-7190b55e29 (1 scala source)[0m
+2026.12.07 16:19:30 INFO  time: compiled 15_c17bc2600e-7190b55e29 in 0.68s[0m
+2026.12.07 16:19:34 INFO  compiling 15_c17bc2600e-7190b55e29 (1 scala source)[0m
+2026.12.07 16:19:34 INFO  time: compiled 15_c17bc2600e-7190b55e29 in 0.48s[0m
+2026.12.07 16:19:42 INFO  compiling 15_c17bc2600e-7190b55e29 (1 scala source)[0m
+2026.12.07 16:19:42 INFO  time: compiled 15_c17bc2600e-7190b55e29 in 0.28s[0m
+2026.12.07 16:19:46 INFO  compiling 15_c17bc2600e-7190b55e29 (1 scala source)[0m
+2026.12.07 16:19:46 INFO  time: compiled 15_c17bc2600e-7190b55e29 in 0.89s[0m
+2026.12.07 16:19:51 INFO  compiling 15_c17bc2600e-7190b55e29 (1 scala source)[0m
+2026.12.07 16:19:51 INFO  time: compiled 15_c17bc2600e-7190b55e29 in 0.31s[0m
+2026.12.07 16:19:55 INFO  compiling 15_c17bc2600e-7190b55e29 (1 scala source)[0m
+2026.12.07 16:19:55 INFO  time: compiled 15_c17bc2600e-7190b55e29 in 0.46s[0m
+Dec 07, 2026 4:19:57 PM org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+WARNING: Unmatched cancel notification for request id 2058
+2026.12.07 16:20:01 INFO  compiling 15_c17bc2600e-7190b55e29 (1 scala source)[0m
+2026.12.07 16:20:01 INFO  time: compiled 15_c17bc2600e-7190b55e29 in 0.84s[0m
+2026.12.07 16:20:04 INFO  compiling 15_c17bc2600e-7190b55e29 (1 scala source)[0m
+2026.12.07 16:20:06 INFO  time: compiled 15_c17bc2600e-7190b55e29 in 1.86s[0m
+2026.12.07 16:20:13 INFO  compiling 15_c17bc2600e-7190b55e29 (1 scala source)[0m
+2026.12.07 16:20:13 INFO  time: compiled 15_c17bc2600e-7190b55e29 in 0.73s[0m
+2026.12.07 16:20:19 INFO  compiling 15_c17bc2600e-7190b55e29 (1 scala source)[0m
+2026.12.07 16:20:19 INFO  time: compiled 15_c17bc2600e-7190b55e29 in 0.46s[0m
+2026.12.07 16:20:30 INFO  compiling 15_c17bc2600e-7190b55e29 (1 scala source)[0m
+2026.12.07 16:20:30 INFO  time: compiled 15_c17bc2600e-7190b55e29 in 0.33s[0m
+2026.12.07 16:20:35 INFO  compiling 15_c17bc2600e-7190b55e29 (1 scala source)[0m
+2026.12.07 16:20:35 INFO  time: compiled 15_c17bc2600e-7190b55e29 in 0.22s[0m
+2026.12.07 16:20:39 INFO  compiling 15_c17bc2600e-7190b55e29 (1 scala source)[0m
+2026.12.07 16:20:39 INFO  time: compiled 15_c17bc2600e-7190b55e29 in 0.62s[0m
+2026.12.07 16:20:43 INFO  compiling 15_c17bc2600e-7190b55e29 (1 scala source)[0m
+2026.12.07 16:20:43 INFO  time: compiled 15_c17bc2600e-7190b55e29 in 0.46s[0m
+2026.12.07 16:20:49 INFO  compiling 15_c17bc2600e-7190b55e29 (1 scala source)[0m
+2026.12.07 16:20:49 INFO  time: compiled 15_c17bc2600e-7190b55e29 in 0.92s[0m
+2026.12.07 16:20:51 INFO  compiling 15_c17bc2600e-7190b55e29 (1 scala source)[0m
+2026.12.07 16:20:51 INFO  time: compiled 15_c17bc2600e-7190b55e29 in 0.6s[0m
+2026.12.07 16:21:26 INFO  compiling 15_c17bc2600e-7190b55e29 (1 scala source)[0m
+2026.12.07 16:21:26 INFO  time: compiled 15_c17bc2600e-7190b55e29 in 0.2s[0m
+Dec 07, 2026 4:21:28 PM org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+WARNING: Unmatched cancel notification for request id 2565
+2026.12.07 16:21:35 INFO  compiling 15_c17bc2600e-7190b55e29 (1 scala source)[0m
+2026.12.07 16:21:35 INFO  time: compiled 15_c17bc2600e-7190b55e29 in 0.22s[0m
+2026.12.07 16:21:41 INFO  compiling 15_c17bc2600e-7190b55e29 (1 scala source)[0m
+2026.12.07 16:21:41 INFO  time: compiled 15_c17bc2600e-7190b55e29 in 0.8s[0m
+2026.12.07 16:21:42 WARN  Could not load snapshot text for /home/ansupedia/Documents/pemrog/judgles/15/Soal1.scala[0m
+2026.12.07 16:21:42 INFO  compiling 15_c17bc2600e-7190b55e29 (1 scala source)[0m
+2026.12.07 16:21:42 INFO  time: compiled 15_c17bc2600e-7190b55e29 in 0.59s[0m
+2026.12.07 16:21:44 INFO  compiling 15_c17bc2600e-7190b55e29 (1 scala source)[0m
+2026.12.07 16:21:44 INFO  time: compiled 15_c17bc2600e-7190b55e29 in 0.65s[0m
+Dec 07, 2026 4:21:45 PM org.eclipse.lsp4j.jsonrpc.services.GenericEndpoint notify
+INFO: Unsupported notification method: $/setTrace
+Dec 07, 2026 4:21:47 PM org.eclipse.lsp4j.jsonrpc.services.GenericEndpoint notify
+INFO: Unsupported notification method: $/setTrace
+2026.12.07 16:22:51 INFO  compiling 15_c17bc2600e-7190b55e29 (1 scala source)[0m
+2026.12.07 16:22:51 INFO  time: compiled 15_c17bc2600e-7190b55e29 in 0.64s[0m
+2026.12.07 16:23:03 INFO  compiling 15_c17bc2600e-7190b55e29 (1 scala source)[0m
+2026.12.07 16:23:03 INFO  time: compiled 15_c17bc2600e-7190b55e29 in 0.54s[0m
+Dec 07, 2026 4:23:48 PM org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+WARNING: Unmatched cancel notification for request id 2795
+2026.12.07 16:26:21 INFO  compiling 15_c17bc2600e-7190b55e29 (1 scala source)[0m
+2026.12.07 16:26:21 INFO  time: compiled 15_c17bc2600e-7190b55e29 in 0.79s[0m
+2026.12.07 16:26:22 INFO  compiling 15_c17bc2600e-7190b55e29 (1 scala source)[0m
+2026.12.07 16:26:22 INFO  time: compiled 15_c17bc2600e-7190b55e29 in 0.52s[0m
+2026.12.07 16:26:25 INFO  compiling 15_c17bc2600e-7190b55e29 (1 scala source)[0m
+2026.12.07 16:26:25 INFO  time: compiled 15_c17bc2600e-7190b55e29 in 0.4s[0m
+2026.12.07 16:26:27 INFO  compiling 15_c17bc2600e-7190b55e29 (1 scala source)[0m
+2026.12.07 16:26:27 INFO  time: compiled 15_c17bc2600e-7190b55e29 in 0.44s[0m
+2026.12.07 16:26:30 INFO  compiling 15_c17bc2600e-7190b55e29 (1 scala source)[0m
+2026.12.07 16:26:30 INFO  time: compiled 15_c17bc2600e-7190b55e29 in 0.77s[0m
+Dec 07, 2026 4:30:20 PM org.eclipse.lsp4j.jsonrpc.services.GenericEndpoint notify
+INFO: Unsupported notification method: $/setTrace
+2026.12.07 16:36:12 INFO  time: compiled 15_c17bc2600e-7190b55e29 in 3ms[0m
+2026.12.07 16:36:12 INFO  BSP server: os.PathError$LastOnEmptyPath: empty path has no last segment[0m
+2026.12.07 16:36:12 INFO  BSP server: 	at os.PathError$LastOnEmptyPath$.apply(Path.scala:276)[0m
+2026.12.07 16:36:12 INFO  BSP server: 	at os.BasePathImpl.last$$anonfun$1(Path.scala:258)[0m
+2026.12.07 16:36:12 INFO  BSP server: 	at scala.Option.getOrElse(Option.scala:201)[0m
+2026.12.07 16:36:12 INFO  BSP server: 	at os.BasePathImpl.last(Path.scala:258)[0m
+2026.12.07 16:36:12 INFO  BSP server: 	at os.BasePathImpl.last$(Path.scala:238)[0m
+2026.12.07 16:36:12 INFO  BSP server: 	at os.RelPath.last(Path.scala:314)[0m
+2026.12.07 16:36:12 INFO  BSP server: 	at scala.build.bsp.BloopSession.isScalaFile$1(BloopSession.scala:40)[0m
+2026.12.07 16:36:12 INFO  BSP server: 	at scala.build.bsp.BloopSession.$anonfun$1(BloopSession.scala:42)[0m
+2026.12.07 16:36:12 INFO  BSP server: 	at scala.build.bsp.BloopSession.registerWatchInputs$$anonfun$1$$anonfun$1(BloopSession.scala:48)[0m
+2026.12.07 16:36:12 INFO  BSP server: 	at scala.runtime.function.JProcedure1.apply(JProcedure1.java:15)[0m
+2026.12.07 16:36:12 INFO  BSP server: 	at scala.runtime.function.JProcedure1.apply(JProcedure1.java:10)[0m
+2026.12.07 16:36:12 INFO  BSP server: 	at scala.build.Build$$anon$4.onNext(Build.scala:1389)[0m
+2026.12.07 16:36:12 INFO  BSP server: 	at scala.build.Build$$anon$4.onNext(Build.scala:1388)[0m
+2026.12.07 16:36:12 INFO  BSP server: 	at com.swoval.files.Observers.onNext(Observers.java:31)[0m
+2026.12.07 16:36:12 INFO  BSP server: 	at com.swoval.files.SymlinkFollowingPathWatcher$1.onNext(SymlinkFollowingPathWatcher.java:58)[0m
+2026.12.07 16:36:12 INFO  BSP server: 	at com.swoval.files.SymlinkFollowingPathWatcher$1.onNext(SymlinkFollowingPathWatcher.java:36)[0m
+2026.12.07 16:36:12 INFO  BSP server: 	at com.swoval.files.Observers.onNext(Observers.java:31)[0m
+2026.12.07 16:36:12 INFO  BSP server: 	at com.swoval.files.NioPathWatcher.runCallbacks(NioPathWatcher.java:462)[0m
+2026.12.07 16:36:12 INFO  BSP server: 	at com.swoval.files.NioPathWatcher.handleEvent(NioPathWatcher.java:486)[0m
+2026.12.07 16:36:12 INFO  BSP server: 	at com.swoval.files.NioPathWatcher.access$300(NioPathWatcher.java:35)[0m
+2026.12.07 16:36:12 INFO  BSP server: 	at com.swoval.files.NioPathWatcher$2.accept(NioPathWatcher.java:108)[0m
+2026.12.07 16:36:12 INFO  BSP server: 	at com.swoval.files.NioPathWatcher$2.accept(NioPathWatcher.java:102)[0m
+2026.12.07 16:36:12 INFO  BSP server: 	at com.swoval.files.NioPathWatcherService$2.run(NioPathWatcherService.java:95)[0m
+2026.12.07 16:36:12 INFO  BSP server: 	at com.oracle.svm.core.thread.PlatformThreads.threadStartRoutine(PlatformThreads.java:807)[0m
+2026.12.07 16:36:12 INFO  BSP server: 	at com.oracle.svm.core.posix.thread.PosixPlatformThreads.pthreadStartRoutine(PosixPlatformThreads.java:210)[0m
+2026.12.07 16:36:12 INFO  Created report: Optional.empty[0m
+2026.12.07 16:36:12 INFO  No project associated with Uri(file:<WORKSPACE>/.scala-build/?id=15_c17bc2600e-7190b55e29) (full report at: "/home/ansupedia/Documents/pemrog/judgles/15/.metals/.reports/bloop/2026-12-07/r_No project associate..._16-36-12-950.md")[0m
+2026.12.07 16:36:12 INFO  No project associated with Uri(file:<WORKSPACE>/.scala-build/?id=15_c17bc2600e-7190b55e29) (full report at: "/home/ansupedia/Documents/pemrog/judgles/15/.metals/.reports/bloop/2026-12-07/r_No project associate..._16-36-12-950.md")[0m
+2026.12.07 16:36:13 INFO  no build target found for /home/ansupedia/Documents/pemrog/judgles/15/A_Mengolah_Data/Soal1.scala. Using presentation compiler with project's scala-library version: 3.10.0[0m
+2026.12.07 16:36:13 INFO  no build target found for /home/ansupedia/Documents/pemrog/judgles/15/A_Mengolah_Data/Soal1.scala. Using presentation compiler with project's scala-library version: 3.10.0[0m
+2026.12.07 16:36:13 WARN  no build target for: /home/ansupedia/Documents/pemrog/judgles/15/A_Mengolah_Data/Soal1.scala[0m
+2026.12.07 16:36:13 INFO  no build target found for /home/ansupedia/Documents/pemrog/judgles/15/A_Mengolah_Data/Soal1.scala. Using presentation compiler with project's scala-library version: 3.10.0[0m
+2026.12.07 16:36:13 INFO  no build target found for /home/ansupedia/Documents/pemrog/judgles/15/A_Mengolah_Data/Soal1.scala. Using presentation compiler with project's scala-library version: 3.10.0[0m
+2026.12.07 16:36:13 INFO  no build target found for /home/ansupedia/Documents/pemrog/judgles/15/A_Mengolah_Data/Soal1.scala. Using presentation compiler with project's scala-library version: 3.10.0[0m
+Dec 07, 2026 4:36:13 PM org.eclipse.lsp4j.jsonrpc.services.GenericEndpoint notify
+INFO: Unsupported notification method: $/setTrace
+2026.12.07 16:38:53 INFO  no build target found for /home/ansupedia/Documents/pemrog/judgles/15/B_Sistem_Analisis_Penjualan_E-Commerce/SoalB.scala. Using presentation compiler with project's scala-library version: 3.10.0[0m
+2026.12.07 16:38:53 WARN  no build target for: /home/ansupedia/Documents/pemrog/judgles/15/B_Sistem_Analisis_Penjualan_E-Commerce/SoalB.scala[0m
+2026.12.07 16:38:54 INFO  no build target found for /home/ansupedia/Documents/pemrog/judgles/15/B_Sistem_Analisis_Penjualan_E-Commerce/SoalB.scala. Using presentation compiler with project's scala-library version: 3.10.0[0m
+2026.12.07 16:38:53 WARN  Could not find semantic tokens for: file:///home/ansupedia/Documents/pemrog/judgles/15/B_Sistem_Analisis_Penjualan_E-Commerce/SoalB.scala[0m
+2026.12.07 16:38:53 INFO  no build target found for /home/ansupedia/Documents/pemrog/judgles/15/B_Sistem_Analisis_Penjualan_E-Commerce/SoalB.scala. Using presentation compiler with project's scala-library version: 3.10.0[0m
+2026.12.07 16:38:53 WARN  Could not find semantic tokens for: file:///home/ansupedia/Documents/pemrog/judgles/15/B_Sistem_Analisis_Penjualan_E-Commerce/SoalB.scala[0m
+2026.12.07 16:38:55 INFO  no build target found for /home/ansupedia/Documents/pemrog/judgles/15/B_Sistem_Analisis_Penjualan_E-Commerce/SoalB.scala. Using presentation compiler with project's scala-library version: 3.10.0[0m
+2026.12.07 16:38:55 INFO  no build target found for /home/ansupedia/Documents/pemrog/judgles/15/B_Sistem_Analisis_Penjualan_E-Commerce/SoalB.scala. Using presentation compiler with project's scala-library version: 3.10.0[0m
+2026.12.07 16:38:56 INFO  no build target found for /home/ansupedia/Documents/pemrog/judgles/15/B_Sistem_Analisis_Penjualan_E-Commerce/SoalB.scala. Using presentation compiler with project's scala-library version: 3.10.0[0m
+2026.12.07 16:38:56 INFO  no build target found for /home/ansupedia/Documents/pemrog/judgles/15/B_Sistem_Analisis_Penjualan_E-Commerce/SoalB.scala. Using presentation compiler with project's scala-library version: 3.10.0[0m
+2026.12.07 16:38:56 WARN  no build target for: /home/ansupedia/Documents/pemrog/judgles/15/B_Sistem_Analisis_Penjualan_E-Commerce/SoalB.scala[0m
+2026.12.07 16:38:56 INFO  no build target found for /home/ansupedia/Documents/pemrog/judgles/15/B_Sistem_Analisis_Penjualan_E-Commerce/SoalB.scala. Using presentation compiler with project's scala-library version: 3.10.0[0m
+2026.12.07 16:39:14 INFO  no build target found for /home/ansupedia/Documents/pemrog/judgles/15/B_Sistem_Analisis_Penjualan_E-Commerce/SoalB.scala. Using presentation compiler with project's scala-library version: 3.10.0[0m
+2026.12.07 16:39:14 INFO  no build target found for /home/ansupedia/Documents/pemrog/judgles/15/B_Sistem_Analisis_Penjualan_E-Commerce/SoalB.scala. Using presentation compiler with project's scala-library version: 3.10.0[0m
+2026.12.07 16:39:14 INFO  no build target found for /home/ansupedia/Documents/pemrog/judgles/15/B_Sistem_Analisis_Penjualan_E-Commerce/SoalB.scala. Using presentation compiler with project's scala-library version: 3.10.0[0m
+2026.12.07 16:39:14 INFO  no build target found for /home/ansupedia/Documents/pemrog/judgles/15/B_Sistem_Analisis_Penjualan_E-Commerce/SoalB.scala. Using presentation compiler with project's scala-library version: 3.10.0[0m
+2026.12.07 16:39:14 INFO  no build target found for /home/ansupedia/Documents/pemrog/judgles/15/B_Sistem_Analisis_Penjualan_E-Commerce/SoalB.scala. Using presentation compiler with project's scala-library version: 3.10.0[0m
+2026.12.07 16:39:14 INFO  no build target found for /home/ansupedia/Documents/pemrog/judgles/15/B_Sistem_Analisis_Penjualan_E-Commerce/SoalB.scala. Using presentation compiler with project's scala-library version: 3.10.0[0m
+2026.12.07 16:39:16 INFO  no build target found for /home/ansupedia/Documents/pemrog/judgles/15/B_Sistem_Analisis_Penjualan_E-Commerce/SoalB.scala. Using presentation compiler with project's scala-library version: 3.10.0[0m
+2026.12.07 16:39:18 INFO  no build target found for /home/ansupedia/Documents/pemrog/judgles/15/B_Sistem_Analisis_Penjualan_E-Commerce/SoalB.scala. Using presentation compiler with project's scala-library version: 3.10.0[0m
+2026.12.07 16:39:52 INFO  no build target found for /home/ansupedia/Documents/pemrog/judgles/15/B_Sistem_Analisis_Penjualan_E-Commerce/SoalB.scala. Using presentation compiler with project's scala-library version: 3.10.0[0m
+2026.12.07 16:40:02 INFO  no build target found for /home/ansupedia/Documents/pemrog/judgles/15/B_Sistem_Analisis_Penjualan_E-Commerce/SoalB.scala. Using presentation compiler with project's scala-library version: 3.10.0[0m
+2026.12.07 16:48:01 INFO  no build target found for /home/ansupedia/Documents/pemrog/judgles/15/B_Sistem_Analisis_Penjualan_E-Commerce/SoalB.scala. Using presentation compiler with project's scala-library version: 3.10.0[0m
+2026.12.07 16:48:01 INFO  no build target found for /home/ansupedia/Documents/pemrog/judgles/15/B_Sistem_Analisis_Penjualan_E-Commerce/SoalB.scala. Using presentation compiler with project's scala-library version: 3.10.0[0m
+2026.12.07 16:48:04 INFO  no build target found for /home/ansupedia/Documents/pemrog/judgles/15/B_Sistem_Analisis_Penjualan_E-Commerce/SoalB.scala. Using presentation compiler with project's scala-library version: 3.10.0[0m
+2026.12.07 16:48:09 INFO  no build target found for /home/ansupedia/Documents/pemrog/judgles/15/B_Sistem_Analisis_Penjualan_E-Commerce/SoalB.scala. Using presentation compiler with project's scala-library version: 3.10.0[0m
+2026.12.07 16:48:09 INFO  no build target found for /home/ansupedia/Documents/pemrog/judgles/15/B_Sistem_Analisis_Penjualan_E-Commerce/SoalB.scala. Using presentation compiler with project's scala-library version: 3.10.0[0m
+2026.12.07 16:48:09 INFO  no build target found for /home/ansupedia/Documents/pemrog/judgles/15/B_Sistem_Analisis_Penjualan_E-Commerce/SoalB.scala. Using presentation compiler with project's scala-library version: 3.10.0[0m
+2026.12.07 16:48:09 INFO  no build target found for /home/ansupedia/Documents/pemrog/judgles/15/B_Sistem_Analisis_Penjualan_E-Commerce/SoalB.scala. Using presentation compiler with project's scala-library version: 3.10.0[0m
+2026.12.07 16:48:10 WARN  no build target for: /home/ansupedia/Documents/pemrog/judgles/15/B_Sistem_Analisis_Penjualan_E-Commerce/SoalB.scala[0m
+2026.12.07 16:48:10 INFO  no build target found for /home/ansupedia/Documents/pemrog/judgles/15/B_Sistem_Analisis_Penjualan_E-Commerce/SoalB.scala. Using presentation compiler with project's scala-library version: 3.10.0[0m
+2026.12.07 16:48:10 INFO  no build target found for /home/ansupedia/Documents/pemrog/judgles/15/B_Sistem_Analisis_Penjualan_E-Commerce/SoalB.scala. Using presentation compiler with project's scala-library version: 3.10.0[0m
+2026.12.07 16:48:12 INFO  no build target found for /home/ansupedia/Documents/pemrog/judgles/15/B_Sistem_Analisis_Penjualan_E-Commerce/SoalB.scala. Using presentation compiler with project's scala-library version: 3.10.0[0m
+2026.12.07 16:48:12 INFO  no build target found for /home/ansupedia/Documents/pemrog/judgles/15/B_Sistem_Analisis_Penjualan_E-Commerce/SoalB.scala. Using presentation compiler with project's scala-library version: 3.10.0[0m
+2026.12.07 16:48:13 INFO  no build target found for /home/ansupedia/Documents/pemrog/judgles/15/B_Sistem_Analisis_Penjualan_E-Commerce/SoalB.scala. Using presentation compiler with project's scala-library version: 3.10.0[0m
+2026.12.07 16:48:13 INFO  no build target found for /home/ansupedia/Documents/pemrog/judgles/15/B_Sistem_Analisis_Penjualan_E-Commerce/SoalB.scala. Using presentation compiler with project's scala-library version: 3.10.0[0m
+2026.12.07 16:51:58 INFO  no build target found for /home/ansupedia/Documents/pemrog/judgles/15/B_Sistem_Analisis_Penjualan_E-Commerce/SoalB.scala. Using presentation compiler with project's scala-library version: 3.10.0[0m
+2026.12.07 16:51:58 INFO  no build target found for /home/ansupedia/Documents/pemrog/judgles/15/B_Sistem_Analisis_Penjualan_E-Commerce/SoalB.scala. Using presentation compiler with project's scala-library version: 3.10.0[0m
+2026.12.07 16:51:58 INFO  no build target found for /home/ansupedia/Documents/pemrog/judgles/15/B_Sistem_Analisis_Penjualan_E-Commerce/SoalB.scala. Using presentation compiler with project's scala-library version: 3.10.0[0m
+2026.12.07 16:51:59 INFO  no build target found for /home/ansupedia/Documents/pemrog/judgles/15/B_Sistem_Analisis_Penjualan_E-Commerce/SoalB.scala. Using presentation compiler with project's scala-library version: 3.10.0[0m
+2026.12.07 16:52:45 INFO  no build target found for /home/ansupedia/Documents/pemrog/judgles/15/B_Sistem_Analisis_Penjualan_E-Commerce/SoalB.scala. Using presentation compiler with project's scala-library version: 3.10.0[0m
+2026.12.07 16:52:45 INFO  no build target found for /home/ansupedia/Documents/pemrog/judgles/15/B_Sistem_Analisis_Penjualan_E-Commerce/SoalB.scala. Using presentation compiler with project's scala-library version: 3.10.0[0m
+2026.12.07 16:53:07 INFO  no build target found for /home/ansupedia/Documents/pemrog/judgles/15/B_Sistem_Analisis_Penjualan_E-Commerce/SoalB.scala. Using presentation compiler with project's scala-library version: 3.10.0[0m
+2026.12.07 16:53:07 INFO  no build target found for /home/ansupedia/Documents/pemrog/judgles/15/B_Sistem_Analisis_Penjualan_E-Commerce/SoalB.scala. Using presentation compiler with project's scala-library version: 3.10.0[0m
+2026.12.07 16:53:07 INFO  no build target found for /home/ansupedia/Documents/pemrog/judgles/15/B_Sistem_Analisis_Penjualan_E-Commerce/SoalB.scala. Using presentation compiler with project's scala-library version: 3.10.0[0m
+2026.12.07 16:53:09 INFO  no build target found for /home/ansupedia/Documents/pemrog/judgles/15/B_Sistem_Analisis_Penjualan_E-Commerce/SoalB.scala. Using presentation compiler with project's scala-library version: 3.10.0[0m
+2026.12.07 16:53:09 INFO  no build target found for /home/ansupedia/Documents/pemrog/judgles/15/B_Sistem_Analisis_Penjualan_E-Commerce/SoalB.scala. Using presentation compiler with project's scala-library version: 3.10.0[0m
+2026.12.07 16:53:09 INFO  no build target found for /home/ansupedia/Documents/pemrog/judgles/15/B_Sistem_Analisis_Penjualan_E-Commerce/SoalB.scala. Using presentation compiler with project's scala-library version: 3.10.0[0m
+2026.12.07 16:53:09 INFO  no build target found for /home/ansupedia/Documents/pemrog/judgles/15/B_Sistem_Analisis_Penjualan_E-Commerce/SoalB.scala. Using presentation compiler with project's scala-library version: 3.10.0[0m
+2026.12.07 16:53:09 INFO  no build target found for /home/ansupedia/Documents/pemrog/judgles/15/B_Sistem_Analisis_Penjualan_E-Commerce/SoalB.scala. Using presentation compiler with project's scala-library version: 3.10.0[0m
+2026.12.07 16:53:10 WARN  no build target for: /home/ansupedia/Documents/pemrog/judgles/15/B_Sistem_Analisis_Penjualan_E-Commerce/SoalB.scala[0m
+2026.12.07 16:53:10 INFO  no build target found for /home/ansupedia/Documents/pemrog/judgles/15/B_Sistem_Analisis_Penjualan_E-Commerce/SoalB.scala. Using presentation compiler with project's scala-library version: 3.10.0[0m
+2026.12.07 16:53:37 INFO  no build target found for /home/ansupedia/Documents/pemrog/judgles/15/B_Sistem_Analisis_Penjualan_E-Commerce/SoalB.scala. Using presentation compiler with project's scala-library version: 3.10.0[0m
+2026.12.07 16:53:48 INFO  no build target found for /home/ansupedia/Documents/pemrog/judgles/15/B_Sistem_Analisis_Penjualan_E-Commerce/SoalB.scala. Using presentation compiler with project's scala-library version: 3.10.0[0m
+2026.12.07 16:53:50 INFO  no build target found for /home/ansupedia/Documents/pemrog/judgles/15/B_Sistem_Analisis_Penjualan_E-Commerce/SoalB.scala. Using presentation compiler with project's scala-library version: 3.10.0[0m
+2026.12.07 16:53:51 INFO  no build target found for /home/ansupedia/Documents/pemrog/judgles/15/B_Sistem_Analisis_Penjualan_E-Commerce/SoalB.scala. Using presentation compiler with project's scala-library version: 3.10.0[0m
+2026.12.07 16:53:51 INFO  no build target found for /home/ansupedia/Documents/pemrog/judgles/15/B_Sistem_Analisis_Penjualan_E-Commerce/SoalB.scala. Using presentation compiler with project's scala-library version: 3.10.0[0m
+2026.12.07 16:53:51 WARN  no build target for: /home/ansupedia/Documents/pemrog/judgles/15/B_Sistem_Analisis_Penjualan_E-Commerce/SoalB.scala[0m
+2026.12.07 16:53:51 INFO  no build target found for /home/ansupedia/Documents/pemrog/judgles/15/B_Sistem_Analisis_Penjualan_E-Commerce/SoalB.scala. Using presentation compiler with project's scala-library version: 3.10.0[0m
+2026.12.07 16:53:54 INFO  no build target found for /home/ansupedia/Documents/pemrog/judgles/15/B_Sistem_Analisis_Penjualan_E-Commerce/SoalB.scala. Using presentation compiler with project's scala-library version: 3.10.0[0m
+2026.12.07 17:13:51 INFO  Shut down connection with build server.[0m
