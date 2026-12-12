@@ -1,0 +1,40 @@
+2026.12.12 12:59:28 WARN  Using H2 2.5.250 which is newer than the version Flyway has been verified with. The latest verified version of H2 is 2.3.232.[0m
+2026.12.12 12:59:29 WARN  no build target for: /home/ansupedia/Documents/pemrog/judgels_repeat/11C_mencari_huruf_pertama/solve.scala[0m
+2026.12.12 12:59:29 INFO  no build target found for /home/ansupedia/Documents/pemrog/judgels_repeat/11C_mencari_huruf_pertama/solve.scala. Using presentation compiler with project's scala-library version: 3.3.8[0m
+2026.12.12 12:59:30 INFO  no build target found for /home/ansupedia/Documents/pemrog/judgels_repeat/11C_mencari_huruf_pertama/solve.scala. Using presentation compiler with project's scala-library version: 3.3.8[0m
+2026.12.12 12:59:32 INFO  no build target found for /home/ansupedia/Documents/pemrog/judgels_repeat/11C_mencari_huruf_pertama/solve.scala. Using presentation compiler with project's scala-library version: 3.3.8[0m
+2026.12.12 12:59:32 INFO  Running List(/home/ansupedia/.local/share/coursier/bin/scala-cli, setup-ide, /home/ansupedia/Documents/pemrog/judgels_repeat)[0m
+2026.12.12 12:59:33 INFO  Attempting to connect to the build server...[0m
+2026.12.12 12:59:33 INFO  Running BSP server List(/home/ansupedia/.local/share/coursier/bin/.scala-cli.aux, bsp, --json-options, /home/ansupedia/Documents/pemrog/judgels_repeat/.scala-build/ide-options-v2.json, --json-launcher-options, /home/ansupedia/Documents/pemrog/judgels_repeat/.scala-build/ide-launcher-options.json, --envs-file, /home/ansupedia/Documents/pemrog/judgels_repeat/.scala-build/ide-envs.json, /home/ansupedia/Documents/pemrog/judgels_repeat)[0m
+2026.12.12 12:59:33 INFO  Tracing is disabled for protocol BSP. To enable tracing of incoming and outgoing JSON messages, create an empty file at /home/ansupedia/Documents/pemrog/judgels_repeat/.metals/bsp.trace.json or /home/ansupedia/.cache/metals/bsp.trace.json[0m
+2026.12.12 12:59:35 INFO  time: Connected to build server in 1.92s[0m
+2026.12.12 12:59:35 INFO  Connected to Build server: scala-cli v1.18.0[0m
+2026.12.12 12:59:35 INFO  time: Imported build in 0.41s[0m
+2026.12.12 12:59:35 INFO  compiling judgels_repeat_41e103cfb2 (9 scala sources)[0m
+2026.12.12 12:59:38 INFO  Required scalafmt dialect rewrite to 'scala3'. Directories:
+- 2_mutlak/solve.scala
+- 4_jumlah_kuadrat/solve.scala
+- 1_Ganjil/solve.scala
+- 10A_jumlah_kuadrat_terbesar/solve.scala
+- 5_penccarian_bilangan_hof/solve.scala
+- 3_faktorial/solve.scala
+- 11C_mencari_huruf_pertama/solve.scala
+- 11B_algoritma_merge/solve.scala
+- 10B_huruf_mutu/solve.scala[0m
+2026.12.12 12:59:46 WARN  Using H2 2.5.250 which is newer than the version Flyway has been verified with. The latest verified version of H2 is 2.3.232.[0m
+2026.12.12 12:59:50 INFO  time: indexed workspace in 14s[0m
+2026.12.12 12:59:50 INFO  compiling judgels_repeat_41e103cfb2 (9 scala sources)[0m
+2026.12.12 12:59:52 INFO  time: compiled judgels_repeat_41e103cfb2 in 2.19s[0m
+2026.12.12 12:59:52 INFO  compiling judgels_repeat_41e103cfb2 (9 scala sources)[0m
+2026.12.12 12:59:52 INFO  Deduplicating compilation of judgels_repeat_41e103cfb2 from bsp client 'scala-cli 1.18.0' (since 18.57s)[0m
+2026.12.12 12:59:52 INFO  compiling judgels_repeat_41e103cfb2 (9 scala sources)[0m
+2026.12.12 12:59:54 INFO  time: compiled judgels_repeat_41e103cfb2 in 1.2s[0m
+2026.12.12 13:00:13 INFO  compiling judgels_repeat_41e103cfb2 (9 scala sources)[0m
+2026.12.12 13:00:15 INFO  time: compiled judgels_repeat_41e103cfb2 in 1.52s[0m
+Dec 12, 2026 1:00:17 PM org.eclipse.lsp4j.jsonrpc.services.GenericEndpoint notify
+INFO: Unsupported notification method: $/setTrace
+2026.12.12 13:00:19 INFO  Shutting down server[0m
+2026.12.12 13:00:19 INFO  Memory monitor stopped[0m
+2026.12.12 13:00:19 INFO  shutting down Metals[0m
+2026.12.12 13:00:19 INFO  Shut down connection with build server.[0m
+2026.12.12 13:00:19 INFO  Exiting server[0m
