@@ -4033,3 +4033,8 @@ WARNING: Unmatched cancel notification for request id 5265
 2026.12.12 15:40:27 INFO  no build target found for /home/ansupedia/Documents/pemrog/judgels_repeat/coba-keke/SImpleCalculator.scala. Using presentation compiler with project's scala-library version: 3.10.0[0m
 2026.12.12 15:41:32 INFO  no build target found for /home/ansupedia/Documents/pemrog/judgels_repeat/coba-keke/SImpleCalculator.scala. Using presentation compiler with project's scala-library version: 3.10.0[0m
 2026.12.12 16:08:48 INFO  no build target found for /home/ansupedia/Documents/pemrog/judgels_repeat/coba-keke/SImpleCalculator.scala. Using presentation compiler with project's scala-library version: 3.10.0[0m
+2026.12.12 16:52:09 INFO  Shutting down server[0m
+2026.12.12 16:52:09 INFO  Memory monitor stopped[0m
+2026.12.12 16:52:09 INFO  shutting down Metals[0m
+2026.12.12 16:52:09 INFO  Shut down connection with build server.[0m
+2026.12.12 16:52:09 INFO  Exiting server[0m

@@ -1,0 +1,559 @@
+2026.12.22 02:57:29 INFO  Started: Metals version 1.6.9 in folders '/home/ansupedia/Documents/pemrog/uas-gpt/S02B_OOP_Penggajian_Karyawan' for client Visual Studio Code 1.146.0.[0m
+2026.12.22 02:57:29 INFO  Memory monitor started[0m
+2026.12.22 02:57:30 WARN  Using H2 2.5.250 which is newer than the version Flyway has been verified with. The latest verified version of H2 is 2.3.232.[0m
+2026.12.22 02:57:31 INFO  no build target found for /home/ansupedia/Documents/pemrog/uas-gpt/S02B_OOP_Penggajian_Karyawan/solve.scala. Using presentation compiler with project's scala-library version: 3.3.8[0m
+2026.12.22 02:57:35 WARN  Could not find semantic tokens for: file:///home/ansupedia/Documents/pemrog/uas-gpt/S02B_OOP_Penggajian_Karyawan/solve.scala[0m
+2026.12.22 02:57:38 INFO  Running List(/home/ansupedia/.local/share/coursier/bin/scala-cli, setup-ide, /home/ansupedia/Documents/pemrog/uas-gpt/S02B_OOP_Penggajian_Karyawan)[0m
+2026.12.22 02:57:38 INFO  Attempting to connect to the build server...[0m
+2026.12.22 02:57:38 INFO  Running BSP server List(/home/ansupedia/.local/share/coursier/bin/.scala-cli.aux, bsp, --json-options, /home/ansupedia/Documents/pemrog/uas-gpt/S02B_OOP_Penggajian_Karyawan/.scala-build/ide-options-v2.json, --json-launcher-options, /home/ansupedia/Documents/pemrog/uas-gpt/S02B_OOP_Penggajian_Karyawan/.scala-build/ide-launcher-options.json, --envs-file, /home/ansupedia/Documents/pemrog/uas-gpt/S02B_OOP_Penggajian_Karyawan/.scala-build/ide-envs.json, /home/ansupedia/Documents/pemrog/uas-gpt/S02B_OOP_Penggajian_Karyawan)[0m
+2026.12.22 02:57:38 INFO  Tracing is disabled for protocol BSP. To enable tracing of incoming and outgoing JSON messages, create an empty file at /home/ansupedia/Documents/pemrog/uas-gpt/S02B_OOP_Penggajian_Karyawan/.metals/bsp.trace.json or /home/ansupedia/.cache/metals/bsp.trace.json[0m
+2026.12.22 02:57:38 INFO  no build target found for /home/ansupedia/Documents/pemrog/uas-gpt/S02B_OOP_Penggajian_Karyawan/solve.scala. Using presentation compiler with project's scala-library version: 3.3.8[0m
+2026.12.22 02:57:38 WARN  Could not find semantic tokens for: file:///home/ansupedia/Documents/pemrog/uas-gpt/S02B_OOP_Penggajian_Karyawan/solve.scala[0m
+2026.12.22 02:57:39 INFO  time: Connected to build server in 1.12s[0m
+2026.12.22 02:57:39 INFO  Connected to Build server: scala-cli v1.18.0[0m
+2026.12.22 02:57:39 INFO  time: Imported build in 0.17s[0m
+2026.12.22 02:57:40 INFO  compiling s02b_oop_penggajian_karyawan_41e103cfb2 (1 scala source)[0m
+2026.12.22 02:57:41 INFO  time: compiled S02B_OOP_Penggajian_Karyawan_41e103cfb2 in 1.12s[0m
+2026.12.22 02:57:44 WARN  Using H2 2.5.250 which is newer than the version Flyway has been verified with. The latest verified version of H2 is 2.3.232.[0m
+2026.12.22 02:57:47 INFO  time: indexed workspace in 7.19s[0m
+2026.12.22 02:57:49 WARN  Could not find semantic tokens for: file:///home/ansupedia/Documents/pemrog/uas-gpt/S02B_OOP_Penggajian_Karyawan/solve.scala[0m
+2026.12.22 02:57:51 WARN  Could not find semantic tokens for: file:///home/ansupedia/Documents/pemrog/uas-gpt/S02B_OOP_Penggajian_Karyawan/solve.scala[0m
+Dec 22, 2026 3:02:30 AM org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+WARNING: Unmatched cancel notification for request id 35
+2026.12.22 03:02:30 WARN  Could not find semantic tokens for: file:///home/ansupedia/Documents/pemrog/uas-gpt/S02B_OOP_Penggajian_Karyawan/solve.scala[0m
+Dec 22, 2026 3:02:32 AM org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+WARNING: Unmatched cancel notification for request id 46
+2026.12.22 03:02:33 WARN  Could not find semantic tokens for: file:///home/ansupedia/Documents/pemrog/uas-gpt/S02B_OOP_Penggajian_Karyawan/solve.scala[0m
+Dec 22, 2026 3:02:40 AM org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+WARNING: Unmatched cancel notification for request id 122
+Dec 22, 2026 3:02:42 AM org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+WARNING: Unmatched cancel notification for request id 143
+2026.12.22 03:03:34 INFO  compiling s02b_oop_penggajian_karyawan_41e103cfb2 (1 scala source)[0m
+2026.12.22 03:03:38 INFO  time: compiled S02B_OOP_Penggajian_Karyawan_41e103cfb2 in 3.81s[0m
+2026.12.22 03:03:38 WARN  Could not load snapshot text for /home/ansupedia/Documents/pemrog/uas-gpt/S02B_OOP_Penggajian_Karyawan/solve.scala[0m
+2026.12.22 03:03:38 INFO  compiling s02b_oop_penggajian_karyawan_41e103cfb2 (1 scala source)[0m
+2026.12.22 03:03:40 INFO  time: compiled S02B_OOP_Penggajian_Karyawan_41e103cfb2 in 1.12s[0m
+2026.12.22 03:04:16 INFO  compiling s02b_oop_penggajian_karyawan_41e103cfb2 (1 scala source)[0m
+2026.12.22 03:04:18 INFO  time: compiled S02B_OOP_Penggajian_Karyawan_41e103cfb2 in 1.18s[0m
+Dec 22, 2026 3:04:18 AM org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+WARNING: Unmatched cancel notification for request id 442
+2026.12.22 03:04:23 INFO  compiling s02b_oop_penggajian_karyawan_41e103cfb2 (1 scala source)[0m
+2026.12.22 03:04:23 WARN  Could not load snapshot text for /home/ansupedia/Documents/pemrog/uas-gpt/S02B_OOP_Penggajian_Karyawan/solve.scala[0m
+2026.12.22 03:04:23 INFO  time: compiled S02B_OOP_Penggajian_Karyawan_41e103cfb2 in 0.39s[0m
+2026.12.22 03:04:24 WARN  Could not load snapshot text for /home/ansupedia/Documents/pemrog/uas-gpt/S02B_OOP_Penggajian_Karyawan/solve.scala[0m
+2026.12.22 03:04:25 WARN  Could not load snapshot text for /home/ansupedia/Documents/pemrog/uas-gpt/S02B_OOP_Penggajian_Karyawan/solve.scala[0m
+2026.12.22 03:04:25 ERROR scalafmt: [3.11.5] /home/ansupedia/Documents/pemrog/uas-gpt/S02B_OOP_Penggajian_Karyawan/solve.scala:3: error: [dialect scala3] `;` expected but `class` found
+    abstrack class Karyawan(){
+             ^[0m
+2026.12.22 03:04:25 INFO  compiling s02b_oop_penggajian_karyawan_41e103cfb2 (1 scala source)[0m
+2026.12.22 03:04:25 INFO  time: compiled S02B_OOP_Penggajian_Karyawan_41e103cfb2 in 0.3s[0m
+2026.12.22 03:04:26 WARN  Could not load snapshot text for /home/ansupedia/Documents/pemrog/uas-gpt/S02B_OOP_Penggajian_Karyawan/solve.scala[0m
+2026.12.22 03:04:28 WARN  Could not load snapshot text for /home/ansupedia/Documents/pemrog/uas-gpt/S02B_OOP_Penggajian_Karyawan/solve.scala[0m
+2026.12.22 03:04:29 INFO  compiling s02b_oop_penggajian_karyawan_41e103cfb2 (1 scala source)[0m
+2026.12.22 03:04:29 INFO  time: compiled S02B_OOP_Penggajian_Karyawan_41e103cfb2 in 0.53s[0m
+2026.12.22 03:04:30 INFO  compiling s02b_oop_penggajian_karyawan_41e103cfb2 (1 scala source)[0m
+2026.12.22 03:04:31 INFO  time: compiled S02B_OOP_Penggajian_Karyawan_41e103cfb2 in 1.17s[0m
+2026.12.22 03:05:41 INFO  compiling s02b_oop_penggajian_karyawan_41e103cfb2 (1 scala source)[0m
+2026.12.22 03:05:41 INFO  time: compiled S02B_OOP_Penggajian_Karyawan_41e103cfb2 in 0.18s[0m
+2026.12.22 03:05:42 WARN  Could not load snapshot text for /home/ansupedia/Documents/pemrog/uas-gpt/S02B_OOP_Penggajian_Karyawan/solve.scala[0m
+2026.12.22 03:05:46 WARN  Could not load snapshot text for /home/ansupedia/Documents/pemrog/uas-gpt/S02B_OOP_Penggajian_Karyawan/solve.scala[0m
+2026.12.22 03:05:48 WARN  Could not load snapshot text for /home/ansupedia/Documents/pemrog/uas-gpt/S02B_OOP_Penggajian_Karyawan/solve.scala[0m
+2026.12.22 03:05:48 WARN  Could not load snapshot text for /home/ansupedia/Documents/pemrog/uas-gpt/S02B_OOP_Penggajian_Karyawan/solve.scala[0m
+2026.12.22 03:05:49 INFO  compiling s02b_oop_penggajian_karyawan_41e103cfb2 (1 scala source)[0m
+2026.12.22 03:05:49 INFO  time: compiled S02B_OOP_Penggajian_Karyawan_41e103cfb2 in 0.56s[0m
+2026.12.22 03:08:11 INFO  Created report: Optional[file:///home/ansupedia/Documents/pemrog/uas-gpt/S02B_OOP_Penggajian_Karyawan/file:/home/ansupedia/Documents/pemrog/uas-gpt/S02B_OOP_Penggajian_Karyawan/solve.scala][0m
+2026.12.22 03:08:11 INFO  expected identifier; obtained def (full report at: "/home/ansupedia/Documents/pemrog/uas-gpt/S02B_OOP_Penggajian_Karyawan/.metals/.reports/metals/2026-12-22/r_scala-toplevel-mtags_03-08-11-383.md")[0m
+2026.12.22 03:08:11 INFO  compiling s02b_oop_penggajian_karyawan_41e103cfb2 (1 scala source)[0m
+2026.12.22 03:08:11 INFO  time: compiled S02B_OOP_Penggajian_Karyawan_41e103cfb2 in 98ms[0m
+Dec 22, 2026 3:08:13 AM org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+WARNING: Unmatched cancel notification for request id 709
+2026.12.22 03:08:18 INFO  compiling s02b_oop_penggajian_karyawan_41e103cfb2 (1 scala source)[0m
+2026.12.22 03:08:18 INFO  time: compiled S02B_OOP_Penggajian_Karyawan_41e103cfb2 in 0.61s[0m
+2026.12.22 03:08:30 INFO  compiling s02b_oop_penggajian_karyawan_41e103cfb2 (1 scala source)[0m
+2026.12.22 03:08:30 INFO  time: compiled S02B_OOP_Penggajian_Karyawan_41e103cfb2 in 0.25s[0m
+Dec 22, 2026 3:08:31 AM org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+WARNING: Unmatched cancel notification for request id 915
+2026.12.22 03:08:34 INFO  compiling s02b_oop_penggajian_karyawan_41e103cfb2 (1 scala source)[0m
+2026.12.22 03:08:34 INFO  time: compiled S02B_OOP_Penggajian_Karyawan_41e103cfb2 in 0.75s[0m
+2026.12.22 03:08:40 INFO  compiling s02b_oop_penggajian_karyawan_41e103cfb2 (1 scala source)[0m
+2026.12.22 03:08:40 INFO  time: compiled S02B_OOP_Penggajian_Karyawan_41e103cfb2 in 0.5s[0m
+2026.12.22 03:08:44 INFO  Created report: Optional[file:///home/ansupedia/Documents/pemrog/uas-gpt/S02B_OOP_Penggajian_Karyawan/file:/home/ansupedia/Documents/pemrog/uas-gpt/S02B_OOP_Penggajian_Karyawan/solve.scala][0m
+2026.12.22 03:08:44 INFO  expected identifier; obtained def (full report at: "/home/ansupedia/Documents/pemrog/uas-gpt/S02B_OOP_Penggajian_Karyawan/.metals/.reports/metals/2026-12-22/r_scala-toplevel-mtags_03-08-44-148.md")[0m
+2026.12.22 03:08:44 INFO  compiling s02b_oop_penggajian_karyawan_41e103cfb2 (1 scala source)[0m
+2026.12.22 03:08:44 INFO  time: compiled S02B_OOP_Penggajian_Karyawan_41e103cfb2 in 0.17s[0m
+2026.12.22 03:08:44 WARN  Could not load snapshot text for /home/ansupedia/Documents/pemrog/uas-gpt/S02B_OOP_Penggajian_Karyawan/solve.scala[0m
+2026.12.22 03:08:44 WARN  Could not load snapshot text for /home/ansupedia/Documents/pemrog/uas-gpt/S02B_OOP_Penggajian_Karyawan/solve.scala[0m
+2026.12.22 03:08:46 WARN  Could not load snapshot text for /home/ansupedia/Documents/pemrog/uas-gpt/S02B_OOP_Penggajian_Karyawan/solve.scala[0m
+2026.12.22 03:08:47 WARN  Could not load snapshot text for /home/ansupedia/Documents/pemrog/uas-gpt/S02B_OOP_Penggajian_Karyawan/solve.scala[0m
+2026.12.22 03:08:47 WARN  Could not load snapshot text for /home/ansupedia/Documents/pemrog/uas-gpt/S02B_OOP_Penggajian_Karyawan/solve.scala[0m
+2026.12.22 03:08:48 WARN  Could not load snapshot text for /home/ansupedia/Documents/pemrog/uas-gpt/S02B_OOP_Penggajian_Karyawan/solve.scala[0m
+2026.12.22 03:08:48 WARN  Could not load snapshot text for /home/ansupedia/Documents/pemrog/uas-gpt/S02B_OOP_Penggajian_Karyawan/solve.scala[0m
+2026.12.22 03:08:50 WARN  Could not load snapshot text for /home/ansupedia/Documents/pemrog/uas-gpt/S02B_OOP_Penggajian_Karyawan/solve.scala[0m
+2026.12.22 03:08:51 WARN  Could not load snapshot text for /home/ansupedia/Documents/pemrog/uas-gpt/S02B_OOP_Penggajian_Karyawan/solve.scala[0m
+2026.12.22 03:08:51 WARN  Could not load snapshot text for /home/ansupedia/Documents/pemrog/uas-gpt/S02B_OOP_Penggajian_Karyawan/solve.scala[0m
+2026.12.22 03:08:52 WARN  Could not load snapshot text for /home/ansupedia/Documents/pemrog/uas-gpt/S02B_OOP_Penggajian_Karyawan/solve.scala[0m
+2026.12.22 03:08:53 INFO  compiling s02b_oop_penggajian_karyawan_41e103cfb2 (1 scala source)[0m
+2026.12.22 03:08:53 INFO  time: compiled S02B_OOP_Penggajian_Karyawan_41e103cfb2 in 0.35s[0m
+2026.12.22 03:09:05 INFO  compiling s02b_oop_penggajian_karyawan_41e103cfb2 (1 scala source)[0m
+2026.12.22 03:09:05 INFO  time: compiled S02B_OOP_Penggajian_Karyawan_41e103cfb2 in 0.11s[0m
+2026.12.22 03:09:13 INFO  compiling s02b_oop_penggajian_karyawan_41e103cfb2 (1 scala source)[0m
+2026.12.22 03:09:13 INFO  time: compiled S02B_OOP_Penggajian_Karyawan_41e103cfb2 in 0.17s[0m
+2026.12.22 03:09:15 INFO  compiling s02b_oop_penggajian_karyawan_41e103cfb2 (1 scala source)[0m
+2026.12.22 03:09:15 INFO  time: compiled S02B_OOP_Penggajian_Karyawan_41e103cfb2 in 0.56s[0m
+2026.12.22 03:09:18 INFO  compiling s02b_oop_penggajian_karyawan_41e103cfb2 (1 scala source)[0m
+2026.12.22 03:09:18 INFO  time: compiled S02B_OOP_Penggajian_Karyawan_41e103cfb2 in 0.42s[0m
+2026.12.22 03:09:22 INFO  compiling s02b_oop_penggajian_karyawan_41e103cfb2 (1 scala source)[0m
+2026.12.22 03:09:22 INFO  time: compiled S02B_OOP_Penggajian_Karyawan_41e103cfb2 in 0.12s[0m
+2026.12.22 03:09:24 INFO  compiling s02b_oop_penggajian_karyawan_41e103cfb2 (1 scala source)[0m
+2026.12.22 03:09:24 INFO  time: compiled S02B_OOP_Penggajian_Karyawan_41e103cfb2 in 0.37s[0m
+2026.12.22 03:09:28 INFO  compiling s02b_oop_penggajian_karyawan_41e103cfb2 (1 scala source)[0m
+2026.12.22 03:09:28 INFO  time: compiled S02B_OOP_Penggajian_Karyawan_41e103cfb2 in 0.13s[0m
+2026.12.22 03:09:32 INFO  compiling s02b_oop_penggajian_karyawan_41e103cfb2 (1 scala source)[0m
+2026.12.22 03:09:32 INFO  time: compiled S02B_OOP_Penggajian_Karyawan_41e103cfb2 in 0.51s[0m
+2026.12.22 03:09:36 INFO  compiling s02b_oop_penggajian_karyawan_41e103cfb2 (1 scala source)[0m
+2026.12.22 03:09:36 INFO  time: compiled S02B_OOP_Penggajian_Karyawan_41e103cfb2 in 0.43s[0m
+2026.12.22 03:09:38 INFO  compiling s02b_oop_penggajian_karyawan_41e103cfb2 (1 scala source)[0m
+2026.12.22 03:09:38 INFO  time: compiled S02B_OOP_Penggajian_Karyawan_41e103cfb2 in 0.36s[0m
+2026.12.22 03:09:40 INFO  compiling s02b_oop_penggajian_karyawan_41e103cfb2 (1 scala source)[0m
+2026.12.22 03:09:40 INFO  time: compiled S02B_OOP_Penggajian_Karyawan_41e103cfb2 in 0.36s[0m
+Dec 22, 2026 3:09:46 AM org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+WARNING: Unmatched cancel notification for request id 1617
+2026.12.22 03:09:50 INFO  compiling s02b_oop_penggajian_karyawan_41e103cfb2 (1 scala source)[0m
+2026.12.22 03:09:50 ERROR scalafmt: [3.11.5] /home/ansupedia/Documents/pemrog/uas-gpt/S02B_OOP_Penggajian_Karyawan/solve.scala:10: error: [dialect scala3] `;` expected but `extends` found
+      extends Karyawan {}
+      ^[0m
+2026.12.22 03:09:50 INFO  time: compiled S02B_OOP_Penggajian_Karyawan_41e103cfb2 in 0.14s[0m
+2026.12.22 03:09:54 INFO  compiling s02b_oop_penggajian_karyawan_41e103cfb2 (1 scala source)[0m
+2026.12.22 03:09:54 INFO  time: compiled S02B_OOP_Penggajian_Karyawan_41e103cfb2 in 0.25s[0m
+2026.12.22 03:09:57 INFO  compiling s02b_oop_penggajian_karyawan_41e103cfb2 (1 scala source)[0m
+2026.12.22 03:09:57 INFO  time: compiled S02B_OOP_Penggajian_Karyawan_41e103cfb2 in 0.16s[0m
+2026.12.22 03:10:02 INFO  compiling s02b_oop_penggajian_karyawan_41e103cfb2 (1 scala source)[0m
+2026.12.22 03:10:02 INFO  time: compiled S02B_OOP_Penggajian_Karyawan_41e103cfb2 in 0.14s[0m
+2026.12.22 03:10:04 INFO  compiling s02b_oop_penggajian_karyawan_41e103cfb2 (1 scala source)[0m
+2026.12.22 03:10:04 INFO  time: compiled S02B_OOP_Penggajian_Karyawan_41e103cfb2 in 0.11s[0m
+2026.12.22 03:10:06 ERROR scalafmt: [3.11.5] /home/ansupedia/Documents/pemrog/uas-gpt/S02B_OOP_Penggajian_Karyawan/solve.scala:8: error: [dialect scala3] illegal start of declaration (possible cause: missing `=' in front of current method body)
+        gaji_pokok + tunjangan
+        ^[0m
+2026.12.22 03:10:09 ERROR scalafmt: [3.11.5] /home/ansupedia/Documents/pemrog/uas-gpt/S02B_OOP_Penggajian_Karyawan/solve.scala:8: error: [dialect scala3] illegal start of declaration (possible cause: missing `=' in front of current method body)
+        gaji_pokok + tunjangan
+        ^[0m
+2026.12.22 03:10:09 INFO  compiling s02b_oop_penggajian_karyawan_41e103cfb2 (1 scala source)[0m
+2026.12.22 03:10:09 INFO  time: compiled S02B_OOP_Penggajian_Karyawan_41e103cfb2 in 0.16s[0m
+2026.12.22 03:10:15 INFO  compiling s02b_oop_penggajian_karyawan_41e103cfb2 (1 scala source)[0m
+2026.12.22 03:10:15 INFO  time: compiled S02B_OOP_Penggajian_Karyawan_41e103cfb2 in 0.15s[0m
+2026.12.22 03:10:19 INFO  compiling s02b_oop_penggajian_karyawan_41e103cfb2 (1 scala source)[0m
+2026.12.22 03:10:19 INFO  time: compiled S02B_OOP_Penggajian_Karyawan_41e103cfb2 in 0.14s[0m
+2026.12.22 03:10:23 INFO  compiling s02b_oop_penggajian_karyawan_41e103cfb2 (1 scala source)[0m
+2026.12.22 03:10:23 INFO  time: compiled S02B_OOP_Penggajian_Karyawan_41e103cfb2 in 0.11s[0m
+2026.12.22 03:10:26 INFO  compiling s02b_oop_penggajian_karyawan_41e103cfb2 (1 scala source)[0m
+2026.12.22 03:10:26 INFO  time: compiled S02B_OOP_Penggajian_Karyawan_41e103cfb2 in 0.1s[0m
+2026.12.22 03:10:27 ERROR scalafmt: [3.11.5] /home/ansupedia/Documents/pemrog/uas-gpt/S02B_OOP_Penggajian_Karyawan/solve.scala:8: error: [dialect scala3] illegal start of declaration (possible cause: missing `=' in front of current method body)
+        gaji_pokok + tunjangan
+        ^[0m
+2026.12.22 03:10:48 INFO  compiling s02b_oop_penggajian_karyawan_41e103cfb2 (1 scala source)[0m
+2026.12.22 03:10:48 INFO  time: compiled S02B_OOP_Penggajian_Karyawan_41e103cfb2 in 0.15s[0m
+Dec 22, 2026 3:10:55 AM org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+WARNING: Unmatched cancel notification for request id 2095
+2026.12.22 03:11:01 INFO  compiling s02b_oop_penggajian_karyawan_41e103cfb2 (1 scala source)[0m
+2026.12.22 03:11:01 INFO  time: compiled S02B_OOP_Penggajian_Karyawan_41e103cfb2 in 0.17s[0m
+2026.12.22 03:11:05 INFO  compiling s02b_oop_penggajian_karyawan_41e103cfb2 (1 scala source)[0m
+2026.12.22 03:11:05 INFO  time: compiled S02B_OOP_Penggajian_Karyawan_41e103cfb2 in 0.12s[0m
+2026.12.22 03:11:06 ERROR scalafmt: [3.11.5] /home/ansupedia/Documents/pemrog/uas-gpt/S02B_OOP_Penggajian_Karyawan/solve.scala:8: error: [dialect scala3] illegal start of declaration (possible cause: missing `=' in front of current method body)
+        gaji_pokok + tunjangan
+        ^[0m
+2026.12.22 03:11:08 ERROR scalafmt: [3.11.5] /home/ansupedia/Documents/pemrog/uas-gpt/S02B_OOP_Penggajian_Karyawan/solve.scala:8: error: [dialect scala3] illegal start of declaration (possible cause: missing `=' in front of current method body)
+        gaji_pokok + tunjangan
+        ^[0m
+Dec 22, 2026 3:11:09 AM org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+WARNING: Unmatched cancel notification for request id 2221
+Dec 22, 2026 3:11:15 AM org.eclipse.lsp4j.jsonrpc.services.GenericEndpoint notify
+INFO: Unsupported notification method: $/setTrace
+Dec 22, 2026 3:11:17 AM org.eclipse.lsp4j.jsonrpc.services.GenericEndpoint notify
+INFO: Unsupported notification method: $/setTrace
+2026.12.22 03:11:26 INFO  compiling s02b_oop_penggajian_karyawan_41e103cfb2 (1 scala source)[0m
+2026.12.22 03:11:26 INFO  time: compiled S02B_OOP_Penggajian_Karyawan_41e103cfb2 in 0.41s[0m
+2026.12.22 03:11:28 INFO  compiling s02b_oop_penggajian_karyawan_41e103cfb2 (1 scala source)[0m
+2026.12.22 03:11:28 INFO  time: compiled S02B_OOP_Penggajian_Karyawan_41e103cfb2 in 0.48s[0m
+2026.12.22 03:11:34 INFO  compiling s02b_oop_penggajian_karyawan_41e103cfb2 (1 scala source)[0m
+2026.12.22 03:11:34 WARN  there was 1 deprecation warning; re-run with -deprecation for details[0m
+2026.12.22 03:11:34 INFO  time: compiled S02B_OOP_Penggajian_Karyawan_41e103cfb2 in 0.75s[0m
+2026.12.22 03:11:55 INFO  compiling s02b_oop_penggajian_karyawan_41e103cfb2 (1 scala source)[0m
+2026.12.22 03:11:55 INFO  time: compiled S02B_OOP_Penggajian_Karyawan_41e103cfb2 in 0.3s[0m
+2026.12.22 03:11:56 ERROR scalafmt: [3.11.5] /home/ansupedia/Documents/pemrog/uas-gpt/S02B_OOP_Penggajian_Karyawan/solve.scala:12: error: [dialect scala3] `;` expected but `extends` found
+      extends Karyawan {
+      ^[0m
+Dec 22, 2026 3:11:59 AM org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+WARNING: Unmatched cancel notification for request id 2339
+2026.12.22 03:12:03 INFO  compiling s02b_oop_penggajian_karyawan_41e103cfb2 (1 scala source)[0m
+2026.12.22 03:12:03 WARN  there was 1 deprecation warning; re-run with -deprecation for details[0m
+2026.12.22 03:12:03 INFO  time: compiled S02B_OOP_Penggajian_Karyawan_41e103cfb2 in 0.35s[0m
+2026.12.22 03:12:04 INFO  compiling s02b_oop_penggajian_karyawan_41e103cfb2 (1 scala source)[0m
+2026.12.22 03:12:04 WARN  there was 1 deprecation warning; re-run with -deprecation for details[0m
+2026.12.22 03:12:04 INFO  time: compiled S02B_OOP_Penggajian_Karyawan_41e103cfb2 in 0.49s[0m
+2026.12.22 03:12:04 INFO  compiling s02b_oop_penggajian_karyawan_41e103cfb2 (1 scala source)[0m
+2026.12.22 03:12:06 WARN  there was 1 deprecation warning; re-run with -deprecation for details[0m
+2026.12.22 03:12:06 INFO  time: compiled S02B_OOP_Penggajian_Karyawan_41e103cfb2 in 0.63s[0m
+2026.12.22 03:12:10 INFO  compiling s02b_oop_penggajian_karyawan_41e103cfb2 (1 scala source)[0m
+2026.12.22 03:12:10 WARN  there was 1 deprecation warning; re-run with -deprecation for details[0m
+2026.12.22 03:12:10 INFO  time: compiled S02B_OOP_Penggajian_Karyawan_41e103cfb2 in 0.4s[0m
+2026.12.22 03:12:16 INFO  compiling s02b_oop_penggajian_karyawan_41e103cfb2 (1 scala source)[0m
+2026.12.22 03:12:16 WARN  there was 1 deprecation warning; re-run with -deprecation for details[0m
+2026.12.22 03:12:16 INFO  time: compiled S02B_OOP_Penggajian_Karyawan_41e103cfb2 in 0.52s[0m
+2026.12.22 03:12:18 INFO  compiling s02b_oop_penggajian_karyawan_41e103cfb2 (1 scala source)[0m
+2026.12.22 03:12:20 INFO  time: compiled S02B_OOP_Penggajian_Karyawan_41e103cfb2 in 1.81s[0m
+2026.12.22 03:12:20 WARN  Could not load snapshot text for /home/ansupedia/Documents/pemrog/uas-gpt/S02B_OOP_Penggajian_Karyawan/solve.scala[0m
+2026.12.22 03:12:22 WARN  Could not load snapshot text for /home/ansupedia/Documents/pemrog/uas-gpt/S02B_OOP_Penggajian_Karyawan/solve.scala[0m
+2026.12.22 03:12:24 WARN  Could not load snapshot text for /home/ansupedia/Documents/pemrog/uas-gpt/S02B_OOP_Penggajian_Karyawan/solve.scala[0m
+2026.12.22 03:12:25 WARN  Could not load snapshot text for /home/ansupedia/Documents/pemrog/uas-gpt/S02B_OOP_Penggajian_Karyawan/solve.scala[0m
+2026.12.22 03:12:26 INFO  compiling s02b_oop_penggajian_karyawan_41e103cfb2 (1 scala source)[0m
+2026.12.22 03:12:27 WARN  Could not load snapshot text for /home/ansupedia/Documents/pemrog/uas-gpt/S02B_OOP_Penggajian_Karyawan/solve.scala[0m
+2026.12.22 03:12:26 WARN  there was 1 deprecation warning; re-run with -deprecation for details[0m
+2026.12.22 03:12:26 INFO  time: compiled S02B_OOP_Penggajian_Karyawan_41e103cfb2 in 0.69s[0m
+2026.12.22 03:12:28 INFO  compiling s02b_oop_penggajian_karyawan_41e103cfb2 (1 scala source)[0m
+2026.12.22 03:12:28 INFO  time: compiled S02B_OOP_Penggajian_Karyawan_41e103cfb2 in 0.41s[0m
+2026.12.22 03:12:29 INFO  compiling s02b_oop_penggajian_karyawan_41e103cfb2 (1 scala source)[0m
+2026.12.22 03:12:29 INFO  time: compiled S02B_OOP_Penggajian_Karyawan_41e103cfb2 in 0.23s[0m
+2026.12.22 03:12:30 INFO  compiling s02b_oop_penggajian_karyawan_41e103cfb2 (1 scala source)[0m
+2026.12.22 03:12:30 WARN  there were 2 deprecation warnings; re-run with -deprecation for details[0m
+2026.12.22 03:12:30 INFO  time: compiled S02B_OOP_Penggajian_Karyawan_41e103cfb2 in 0.54s[0m
+2026.12.22 03:12:30 INFO  compiling s02b_oop_penggajian_karyawan_41e103cfb2 (1 scala source)[0m
+2026.12.22 03:12:32 WARN  there were 2 deprecation warnings; re-run with -deprecation for details[0m
+2026.12.22 03:12:32 INFO  time: compiled S02B_OOP_Penggajian_Karyawan_41e103cfb2 in 0.58s[0m
+2026.12.22 03:12:35 INFO  compiling s02b_oop_penggajian_karyawan_41e103cfb2 (1 scala source)[0m
+2026.12.22 03:12:35 INFO  time: compiled S02B_OOP_Penggajian_Karyawan_41e103cfb2 in 0.24s[0m
+2026.12.22 03:12:36 WARN  Could not load snapshot text for /home/ansupedia/Documents/pemrog/uas-gpt/S02B_OOP_Penggajian_Karyawan/solve.scala[0m
+2026.12.22 03:12:37 WARN  Could not load snapshot text for /home/ansupedia/Documents/pemrog/uas-gpt/S02B_OOP_Penggajian_Karyawan/solve.scala[0m
+2026.12.22 03:12:37 INFO  compiling s02b_oop_penggajian_karyawan_41e103cfb2 (1 scala source)[0m
+2026.12.22 03:12:37 WARN  Could not load snapshot text for /home/ansupedia/Documents/pemrog/uas-gpt/S02B_OOP_Penggajian_Karyawan/solve.scala[0m
+2026.12.22 03:12:37 WARN  Could not load snapshot text for /home/ansupedia/Documents/pemrog/uas-gpt/S02B_OOP_Penggajian_Karyawan/solve.scala[0m
+2026.12.22 03:12:37 WARN  Could not load snapshot text for /home/ansupedia/Documents/pemrog/uas-gpt/S02B_OOP_Penggajian_Karyawan/solve.scala[0m
+2026.12.22 03:12:37 WARN  Could not load snapshot text for /home/ansupedia/Documents/pemrog/uas-gpt/S02B_OOP_Penggajian_Karyawan/solve.scala[0m
+2026.12.22 03:12:37 WARN  there were 2 deprecation warnings; re-run with -deprecation for details[0m
+2026.12.22 03:12:37 INFO  time: compiled S02B_OOP_Penggajian_Karyawan_41e103cfb2 in 0.65s[0m
+2026.12.22 03:12:37 INFO  compiling s02b_oop_penggajian_karyawan_41e103cfb2 (1 scala source)[0m
+2026.12.22 03:12:38 WARN  there were 2 deprecation warnings; re-run with -deprecation for details[0m
+2026.12.22 03:12:38 INFO  time: compiled S02B_OOP_Penggajian_Karyawan_41e103cfb2 in 0.62s[0m
+2026.12.22 03:12:49 INFO  compiling s02b_oop_penggajian_karyawan_41e103cfb2 (1 scala source)[0m
+2026.12.22 03:12:49 WARN  Could not load snapshot text for /home/ansupedia/Documents/pemrog/uas-gpt/S02B_OOP_Penggajian_Karyawan/solve.scala[0m
+2026.12.22 03:12:49 WARN  there were 2 deprecation warnings; re-run with -deprecation for details[0m
+2026.12.22 03:12:49 INFO  time: compiled S02B_OOP_Penggajian_Karyawan_41e103cfb2 in 0.55s[0m
+2026.12.22 03:12:58 INFO  compiling s02b_oop_penggajian_karyawan_41e103cfb2 (1 scala source)[0m
+2026.12.22 03:12:58 INFO  time: compiled S02B_OOP_Penggajian_Karyawan_41e103cfb2 in 0.27s[0m
+2026.12.22 03:13:05 INFO  compiling s02b_oop_penggajian_karyawan_41e103cfb2 (1 scala source)[0m
+2026.12.22 03:13:05 INFO  time: compiled S02B_OOP_Penggajian_Karyawan_41e103cfb2 in 0.23s[0m
+2026.12.22 03:13:07 INFO  compiling s02b_oop_penggajian_karyawan_41e103cfb2 (1 scala source)[0m
+2026.12.22 03:13:07 INFO  time: compiled S02B_OOP_Penggajian_Karyawan_41e103cfb2 in 0.39s[0m
+2026.12.22 03:13:13 INFO  compiling s02b_oop_penggajian_karyawan_41e103cfb2 (1 scala source)[0m
+2026.12.22 03:13:13 WARN  there were 2 deprecation warnings; re-run with -deprecation for details[0m
+2026.12.22 03:13:13 INFO  time: compiled S02B_OOP_Penggajian_Karyawan_41e103cfb2 in 0.59s[0m
+2026.12.22 03:13:18 INFO  compiling s02b_oop_penggajian_karyawan_41e103cfb2 (1 scala source)[0m
+2026.12.22 03:13:18 INFO  time: compiled S02B_OOP_Penggajian_Karyawan_41e103cfb2 in 0.32s[0m
+2026.12.22 03:13:20 INFO  compiling s02b_oop_penggajian_karyawan_41e103cfb2 (1 scala source)[0m
+2026.12.22 03:13:20 WARN  there were 2 deprecation warnings; re-run with -deprecation for details[0m
+2026.12.22 03:13:20 INFO  time: compiled S02B_OOP_Penggajian_Karyawan_41e103cfb2 in 0.64s[0m
+2026.12.22 03:14:52 INFO  compiling s02b_oop_penggajian_karyawan_41e103cfb2 (1 scala source)[0m
+2026.12.22 03:14:52 INFO  time: compiled S02B_OOP_Penggajian_Karyawan_41e103cfb2 in 0.32s[0m
+2026.12.22 03:14:55 INFO  compiling s02b_oop_penggajian_karyawan_41e103cfb2 (1 scala source)[0m
+2026.12.22 03:14:55 WARN  there were 2 deprecation warnings; re-run with -deprecation for details[0m
+2026.12.22 03:14:55 INFO  time: compiled S02B_OOP_Penggajian_Karyawan_41e103cfb2 in 0.64s[0m
+2026.12.22 03:14:58 INFO  compiling s02b_oop_penggajian_karyawan_41e103cfb2 (1 scala source)[0m
+2026.12.22 03:14:58 WARN  there were 2 deprecation warnings; re-run with -deprecation for details[0m
+2026.12.22 03:14:58 INFO  time: compiled S02B_OOP_Penggajian_Karyawan_41e103cfb2 in 0.48s[0m
+2026.12.22 03:15:00 INFO  compiling s02b_oop_penggajian_karyawan_41e103cfb2 (1 scala source)[0m
+2026.12.22 03:15:00 WARN  there were 2 deprecation warnings; re-run with -deprecation for details[0m
+2026.12.22 03:15:00 INFO  time: compiled S02B_OOP_Penggajian_Karyawan_41e103cfb2 in 0.56s[0m
+2026.12.22 03:15:03 INFO  compiling s02b_oop_penggajian_karyawan_41e103cfb2 (1 scala source)[0m
+2026.12.22 03:15:03 WARN  there were 2 deprecation warnings; re-run with -deprecation for details[0m
+2026.12.22 03:15:03 INFO  time: compiled S02B_OOP_Penggajian_Karyawan_41e103cfb2 in 0.41s[0m
+2026.12.22 03:15:06 INFO  compiling s02b_oop_penggajian_karyawan_41e103cfb2 (1 scala source)[0m
+2026.12.22 03:15:06 WARN  there were 2 deprecation warnings; re-run with -deprecation for details[0m
+2026.12.22 03:15:06 INFO  time: compiled S02B_OOP_Penggajian_Karyawan_41e103cfb2 in 0.63s[0m
+2026.12.22 03:15:09 INFO  compiling s02b_oop_penggajian_karyawan_41e103cfb2 (1 scala source)[0m
+2026.12.22 03:15:09 WARN  there were 2 deprecation warnings; re-run with -deprecation for details[0m
+2026.12.22 03:15:09 INFO  time: compiled S02B_OOP_Penggajian_Karyawan_41e103cfb2 in 0.44s[0m
+2026.12.22 03:15:23 INFO  compiling s02b_oop_penggajian_karyawan_41e103cfb2 (1 scala source)[0m
+2026.12.22 03:15:23 INFO  time: compiled S02B_OOP_Penggajian_Karyawan_41e103cfb2 in 0.26s[0m
+2026.12.22 03:15:24 INFO  compiling s02b_oop_penggajian_karyawan_41e103cfb2 (1 scala source)[0m
+2026.12.22 03:15:24 WARN  there were 2 deprecation warnings; re-run with -deprecation for details[0m
+2026.12.22 03:15:24 INFO  time: compiled S02B_OOP_Penggajian_Karyawan_41e103cfb2 in 0.44s[0m
+2026.12.22 03:16:17 INFO  compiling s02b_oop_penggajian_karyawan_41e103cfb2 (1 scala source)[0m
+2026.12.22 03:16:17 WARN  there were 2 deprecation warnings; re-run with -deprecation for details[0m
+2026.12.22 03:16:17 INFO  time: compiled S02B_OOP_Penggajian_Karyawan_41e103cfb2 in 0.49s[0m
+2026.12.22 03:16:24 INFO  compiling s02b_oop_penggajian_karyawan_41e103cfb2 (1 scala source)[0m
+2026.12.22 03:16:24 WARN  there were 2 deprecation warnings; re-run with -deprecation for details[0m
+2026.12.22 03:16:24 INFO  time: compiled S02B_OOP_Penggajian_Karyawan_41e103cfb2 in 0.93s[0m
+2026.12.22 03:16:38 INFO  compiling s02b_oop_penggajian_karyawan_41e103cfb2 (1 scala source)[0m
+2026.12.22 03:16:38 WARN  there were 2 deprecation warnings; re-run with -deprecation for details[0m
+2026.12.22 03:16:38 INFO  time: compiled S02B_OOP_Penggajian_Karyawan_41e103cfb2 in 0.95s[0m
+2026.12.22 03:17:35 INFO  compiling s02b_oop_penggajian_karyawan_41e103cfb2 (1 scala source)[0m
+2026.12.22 03:17:35 INFO  time: compiled S02B_OOP_Penggajian_Karyawan_41e103cfb2 in 0.29s[0m
+Dec 22, 2026 3:17:39 AM org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+WARNING: Unmatched cancel notification for request id 3333
+2026.12.22 03:17:43 INFO  compiling s02b_oop_penggajian_karyawan_41e103cfb2 (1 scala source)[0m
+2026.12.22 03:17:43 INFO  time: compiled S02B_OOP_Penggajian_Karyawan_41e103cfb2 in 0.32s[0m
+2026.12.22 03:20:01 INFO  compiling s02b_oop_penggajian_karyawan_41e103cfb2 (1 scala source)[0m
+2026.12.22 03:20:01 INFO  time: compiled S02B_OOP_Penggajian_Karyawan_41e103cfb2 in 0.61s[0m
+2026.12.22 03:20:03 INFO  compiling s02b_oop_penggajian_karyawan_41e103cfb2 (1 scala source)[0m
+2026.12.22 03:20:03 INFO  time: compiled S02B_OOP_Penggajian_Karyawan_41e103cfb2 in 0.55s[0m
+2026.12.22 03:20:06 INFO  compiling s02b_oop_penggajian_karyawan_41e103cfb2 (1 scala source)[0m
+2026.12.22 03:20:06 INFO  time: compiled S02B_OOP_Penggajian_Karyawan_41e103cfb2 in 0.31s[0m
+2026.12.22 03:20:07 INFO  compiling s02b_oop_penggajian_karyawan_41e103cfb2 (1 scala source)[0m
+2026.12.22 03:20:07 INFO  time: compiled S02B_OOP_Penggajian_Karyawan_41e103cfb2 in 0.26s[0m
+2026.12.22 03:20:12 INFO  compiling s02b_oop_penggajian_karyawan_41e103cfb2 (1 scala source)[0m
+2026.12.22 03:20:12 INFO  time: compiled S02B_OOP_Penggajian_Karyawan_41e103cfb2 in 0.33s[0m
+2026.12.22 03:20:12 INFO  compiling s02b_oop_penggajian_karyawan_41e103cfb2 (1 scala source)[0m
+2026.12.22 03:20:12 INFO  time: compiled S02B_OOP_Penggajian_Karyawan_41e103cfb2 in 0.33s[0m
+2026.12.22 03:20:15 INFO  compiling s02b_oop_penggajian_karyawan_41e103cfb2 (1 scala source)[0m
+2026.12.22 03:20:15 INFO  time: compiled S02B_OOP_Penggajian_Karyawan_41e103cfb2 in 0.27s[0m
+2026.12.22 03:20:26 INFO  compiling s02b_oop_penggajian_karyawan_41e103cfb2 (1 scala source)[0m
+2026.12.22 03:20:26 INFO  time: compiled S02B_OOP_Penggajian_Karyawan_41e103cfb2 in 0.25s[0m
+2026.12.22 03:20:32 INFO  compiling s02b_oop_penggajian_karyawan_41e103cfb2 (1 scala source)[0m
+2026.12.22 03:20:33 INFO  time: compiled S02B_OOP_Penggajian_Karyawan_41e103cfb2 in 1.16s[0m
+2026.12.22 03:20:33 INFO  compiling s02b_oop_penggajian_karyawan_41e103cfb2 (1 scala source)[0m
+2026.12.22 03:20:34 INFO  time: compiled S02B_OOP_Penggajian_Karyawan_41e103cfb2 in 1.34s[0m
+2026.12.22 03:20:36 INFO  compiling s02b_oop_penggajian_karyawan_41e103cfb2 (1 scala source)[0m
+2026.12.22 03:20:37 INFO  time: compiled S02B_OOP_Penggajian_Karyawan_41e103cfb2 in 1.01s[0m
+Dec 22, 2026 3:20:48 AM org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+WARNING: Unmatched cancel notification for request id 3923
+2026.12.22 03:20:58 INFO  compiling s02b_oop_penggajian_karyawan_41e103cfb2 (1 scala source)[0m
+2026.12.22 03:20:59 INFO  time: compiled S02B_OOP_Penggajian_Karyawan_41e103cfb2 in 1.45s[0m
+2026.12.22 03:20:59 INFO  compiling s02b_oop_penggajian_karyawan_41e103cfb2 (1 scala source)[0m
+2026.12.22 03:21:01 INFO  time: compiled S02B_OOP_Penggajian_Karyawan_41e103cfb2 in 0.99s[0m
+2026.12.22 03:21:01 INFO  compiling s02b_oop_penggajian_karyawan_41e103cfb2 (1 scala source)[0m
+2026.12.22 03:21:02 INFO  time: compiled S02B_OOP_Penggajian_Karyawan_41e103cfb2 in 1.22s[0m
+2026.12.22 03:21:09 INFO  compiling s02b_oop_penggajian_karyawan_41e103cfb2 (1 scala source)[0m
+2026.12.22 03:21:09 INFO  time: compiled S02B_OOP_Penggajian_Karyawan_41e103cfb2 in 0.45s[0m
+2026.12.22 03:21:09 INFO  compiling s02b_oop_penggajian_karyawan_41e103cfb2 (1 scala source)[0m
+2026.12.22 03:21:11 INFO  time: compiled S02B_OOP_Penggajian_Karyawan_41e103cfb2 in 0.44s[0m
+2026.12.22 03:21:17 INFO  compiling s02b_oop_penggajian_karyawan_41e103cfb2 (1 scala source)[0m
+2026.12.22 03:21:17 INFO  time: compiled S02B_OOP_Penggajian_Karyawan_41e103cfb2 in 0.33s[0m
+2026.12.22 03:21:19 INFO  compiling s02b_oop_penggajian_karyawan_41e103cfb2 (1 scala source)[0m
+2026.12.22 03:21:19 INFO  time: compiled S02B_OOP_Penggajian_Karyawan_41e103cfb2 in 0.28s[0m
+2026.12.22 03:21:23 INFO  compiling s02b_oop_penggajian_karyawan_41e103cfb2 (1 scala source)[0m
+2026.12.22 03:21:23 INFO  time: compiled S02B_OOP_Penggajian_Karyawan_41e103cfb2 in 0.43s[0m
+Dec 22, 2026 3:21:33 AM org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+WARNING: Unmatched cancel notification for request id 4384
+Dec 22, 2026 3:21:33 AM org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+WARNING: Unmatched cancel notification for request id 4386
+2026.12.22 03:21:36 INFO  compiling s02b_oop_penggajian_karyawan_41e103cfb2 (1 scala source)[0m
+2026.12.22 03:21:36 INFO  time: compiled S02B_OOP_Penggajian_Karyawan_41e103cfb2 in 0.73s[0m
+2026.12.22 03:21:40 INFO  compiling s02b_oop_penggajian_karyawan_41e103cfb2 (1 scala source)[0m
+2026.12.22 03:21:40 INFO  time: compiled S02B_OOP_Penggajian_Karyawan_41e103cfb2 in 0.33s[0m
+2026.12.22 03:21:43 INFO  compiling s02b_oop_penggajian_karyawan_41e103cfb2 (1 scala source)[0m
+2026.12.22 03:21:43 INFO  time: compiled S02B_OOP_Penggajian_Karyawan_41e103cfb2 in 0.37s[0m
+2026.12.22 03:21:44 INFO  compiling s02b_oop_penggajian_karyawan_41e103cfb2 (1 scala source)[0m
+2026.12.22 03:21:45 INFO  time: compiled S02B_OOP_Penggajian_Karyawan_41e103cfb2 in 1.2s[0m
+2026.12.22 03:21:47 INFO  compiling s02b_oop_penggajian_karyawan_41e103cfb2 (1 scala source)[0m
+2026.12.22 03:21:47 INFO  time: compiled S02B_OOP_Penggajian_Karyawan_41e103cfb2 in 0.89s[0m
+2026.12.22 03:21:48 INFO  compiling s02b_oop_penggajian_karyawan_41e103cfb2 (1 scala source)[0m
+2026.12.22 03:21:48 INFO  time: compiled S02B_OOP_Penggajian_Karyawan_41e103cfb2 in 0.8s[0m
+2026.12.22 03:22:00 INFO  compiling s02b_oop_penggajian_karyawan_41e103cfb2 (1 scala source)[0m
+2026.12.22 03:22:00 INFO  time: compiled S02B_OOP_Penggajian_Karyawan_41e103cfb2 in 0.68s[0m
+2026.12.22 03:22:07 INFO  compiling s02b_oop_penggajian_karyawan_41e103cfb2 (1 scala source)[0m
+2026.12.22 03:22:07 INFO  time: compiled S02B_OOP_Penggajian_Karyawan_41e103cfb2 in 0.91s[0m
+Dec 22, 2026 3:22:12 AM org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+WARNING: Unmatched cancel notification for request id 4732
+2026.12.22 03:22:14 INFO  compiling s02b_oop_penggajian_karyawan_41e103cfb2 (1 scala source)[0m
+2026.12.22 03:22:14 INFO  time: compiled S02B_OOP_Penggajian_Karyawan_41e103cfb2 in 0.89s[0m
+2026.12.22 03:22:25 INFO  compiling s02b_oop_penggajian_karyawan_41e103cfb2 (1 scala source)[0m
+2026.12.22 03:22:25 INFO  time: compiled S02B_OOP_Penggajian_Karyawan_41e103cfb2 in 0.39s[0m
+2026.12.22 03:22:34 INFO  compiling s02b_oop_penggajian_karyawan_41e103cfb2 (1 scala source)[0m
+2026.12.22 03:22:34 INFO  time: compiled S02B_OOP_Penggajian_Karyawan_41e103cfb2 in 0.38s[0m
+2026.12.22 03:22:44 INFO  compiling s02b_oop_penggajian_karyawan_41e103cfb2 (1 scala source)[0m
+2026.12.22 03:22:44 WARN  there were 2 deprecation warnings; re-run with -deprecation for details[0m
+2026.12.22 03:22:44 INFO  time: compiled S02B_OOP_Penggajian_Karyawan_41e103cfb2 in 0.71s[0m
+2026.12.22 03:22:49 INFO  compiling s02b_oop_penggajian_karyawan_41e103cfb2 (1 scala source)[0m
+2026.12.22 03:22:49 WARN  there were 2 deprecation warnings; re-run with -deprecation for details[0m
+2026.12.22 03:22:49 INFO  time: compiled S02B_OOP_Penggajian_Karyawan_41e103cfb2 in 0.52s[0m
+2026.12.22 03:23:32 INFO  compiling s02b_oop_penggajian_karyawan_41e103cfb2 (1 scala source)[0m
+2026.12.22 03:23:32 WARN  there were 2 deprecation warnings; re-run with -deprecation for details[0m
+2026.12.22 03:23:32 INFO  time: compiled S02B_OOP_Penggajian_Karyawan_41e103cfb2 in 0.77s[0m
+2026.12.22 03:23:38 INFO  compiling s02b_oop_penggajian_karyawan_41e103cfb2 (1 scala source)[0m
+2026.12.22 03:23:38 WARN  Could not load snapshot text for /home/ansupedia/Documents/pemrog/uas-gpt/S02B_OOP_Penggajian_Karyawan/solve.scala[0m
+2026.12.22 03:23:38 INFO  time: compiled S02B_OOP_Penggajian_Karyawan_41e103cfb2 in 0.31s[0m
+2026.12.22 03:23:39 WARN  Could not load snapshot text for /home/ansupedia/Documents/pemrog/uas-gpt/S02B_OOP_Penggajian_Karyawan/solve.scala[0m
+2026.12.22 03:23:39 WARN  Could not load snapshot text for /home/ansupedia/Documents/pemrog/uas-gpt/S02B_OOP_Penggajian_Karyawan/solve.scala[0m
+2026.12.22 03:23:38 WARN  Could not load snapshot text for /home/ansupedia/Documents/pemrog/uas-gpt/S02B_OOP_Penggajian_Karyawan/solve.scala[0m
+2026.12.22 03:23:39 INFO  compiling s02b_oop_penggajian_karyawan_41e103cfb2 (1 scala source)[0m
+2026.12.22 03:23:39 WARN  Could not load snapshot text for /home/ansupedia/Documents/pemrog/uas-gpt/S02B_OOP_Penggajian_Karyawan/solve.scala[0m
+2026.12.22 03:23:39 INFO  time: compiled S02B_OOP_Penggajian_Karyawan_41e103cfb2 in 0.75s[0m
+2026.12.22 03:23:40 WARN  Could not load snapshot text for /home/ansupedia/Documents/pemrog/uas-gpt/S02B_OOP_Penggajian_Karyawan/solve.scala[0m
+2026.12.22 03:23:44 WARN  Could not load snapshot text for /home/ansupedia/Documents/pemrog/uas-gpt/S02B_OOP_Penggajian_Karyawan/solve.scala[0m
+2026.12.22 03:23:44 WARN  Could not load snapshot text for /home/ansupedia/Documents/pemrog/uas-gpt/S02B_OOP_Penggajian_Karyawan/solve.scala[0m
+2026.12.22 03:23:44 WARN  Could not load snapshot text for /home/ansupedia/Documents/pemrog/uas-gpt/S02B_OOP_Penggajian_Karyawan/solve.scala[0m
+2026.12.22 03:23:44 WARN  Could not load snapshot text for /home/ansupedia/Documents/pemrog/uas-gpt/S02B_OOP_Penggajian_Karyawan/solve.scala[0m
+2026.12.22 03:23:44 WARN  Could not load snapshot text for /home/ansupedia/Documents/pemrog/uas-gpt/S02B_OOP_Penggajian_Karyawan/solve.scala[0m
+2026.12.22 03:23:44 WARN  Could not load snapshot text for /home/ansupedia/Documents/pemrog/uas-gpt/S02B_OOP_Penggajian_Karyawan/solve.scala[0m
+2026.12.22 03:23:44 WARN  Could not load snapshot text for /home/ansupedia/Documents/pemrog/uas-gpt/S02B_OOP_Penggajian_Karyawan/solve.scala[0m
+2026.12.22 03:23:44 WARN  Could not load snapshot text for /home/ansupedia/Documents/pemrog/uas-gpt/S02B_OOP_Penggajian_Karyawan/solve.scala[0m
+2026.12.22 03:23:44 WARN  Could not load snapshot text for /home/ansupedia/Documents/pemrog/uas-gpt/S02B_OOP_Penggajian_Karyawan/solve.scala[0m
+2026.12.22 03:23:44 WARN  Could not load snapshot text for /home/ansupedia/Documents/pemrog/uas-gpt/S02B_OOP_Penggajian_Karyawan/solve.scala[0m
+2026.12.22 03:23:44 WARN  Could not load snapshot text for /home/ansupedia/Documents/pemrog/uas-gpt/S02B_OOP_Penggajian_Karyawan/solve.scala[0m
+2026.12.22 03:23:44 WARN  Could not load snapshot text for /home/ansupedia/Documents/pemrog/uas-gpt/S02B_OOP_Penggajian_Karyawan/solve.scala[0m
+2026.12.22 03:23:45 WARN  Could not load snapshot text for /home/ansupedia/Documents/pemrog/uas-gpt/S02B_OOP_Penggajian_Karyawan/solve.scala[0m
+2026.12.22 03:23:45 WARN  Could not load snapshot text for /home/ansupedia/Documents/pemrog/uas-gpt/S02B_OOP_Penggajian_Karyawan/solve.scala[0m
+2026.12.22 03:23:45 WARN  Could not load snapshot text for /home/ansupedia/Documents/pemrog/uas-gpt/S02B_OOP_Penggajian_Karyawan/solve.scala[0m
+2026.12.22 03:23:45 WARN  Could not load snapshot text for /home/ansupedia/Documents/pemrog/uas-gpt/S02B_OOP_Penggajian_Karyawan/solve.scala[0m
+2026.12.22 03:23:46 INFO  compiling s02b_oop_penggajian_karyawan_41e103cfb2 (1 scala source)[0m
+2026.12.22 03:23:46 WARN  Could not load snapshot text for /home/ansupedia/Documents/pemrog/uas-gpt/S02B_OOP_Penggajian_Karyawan/solve.scala[0m
+2026.12.22 03:23:47 INFO  time: compiled S02B_OOP_Penggajian_Karyawan_41e103cfb2 in 1.4s[0m
+2026.12.22 03:23:48 WARN  Could not load snapshot text for /home/ansupedia/Documents/pemrog/uas-gpt/S02B_OOP_Penggajian_Karyawan/solve.scala[0m
+2026.12.22 03:23:52 WARN  Could not load snapshot text for /home/ansupedia/Documents/pemrog/uas-gpt/S02B_OOP_Penggajian_Karyawan/solve.scala[0m
+2026.12.22 03:23:53 INFO  compiling s02b_oop_penggajian_karyawan_41e103cfb2 (1 scala source)[0m
+2026.12.22 03:23:53 INFO  time: compiled S02B_OOP_Penggajian_Karyawan_41e103cfb2 in 0.85s[0m
+2026.12.22 03:23:54 WARN  Could not load snapshot text for /home/ansupedia/Documents/pemrog/uas-gpt/S02B_OOP_Penggajian_Karyawan/solve.scala[0m
+2026.12.22 03:23:55 INFO  compiling s02b_oop_penggajian_karyawan_41e103cfb2 (1 scala source)[0m
+2026.12.22 03:23:55 INFO  time: compiled S02B_OOP_Penggajian_Karyawan_41e103cfb2 in 0.79s[0m
+2026.12.22 03:23:56 WARN  Could not load snapshot text for /home/ansupedia/Documents/pemrog/uas-gpt/S02B_OOP_Penggajian_Karyawan/solve.scala[0m
+2026.12.22 03:23:57 WARN  Could not load snapshot text for /home/ansupedia/Documents/pemrog/uas-gpt/S02B_OOP_Penggajian_Karyawan/solve.scala[0m
+2026.12.22 03:23:58 INFO  compiling s02b_oop_penggajian_karyawan_41e103cfb2 (1 scala source)[0m
+2026.12.22 03:23:59 INFO  time: compiled S02B_OOP_Penggajian_Karyawan_41e103cfb2 in 1.02s[0m
+2026.12.22 03:23:59 WARN  Could not load snapshot text for /home/ansupedia/Documents/pemrog/uas-gpt/S02B_OOP_Penggajian_Karyawan/solve.scala[0m
+2026.12.22 03:24:00 INFO  compiling s02b_oop_penggajian_karyawan_41e103cfb2 (1 scala source)[0m
+2026.12.22 03:24:00 INFO  time: compiled S02B_OOP_Penggajian_Karyawan_41e103cfb2 in 0.79s[0m
+2026.12.22 03:24:02 WARN  Could not load snapshot text for /home/ansupedia/Documents/pemrog/uas-gpt/S02B_OOP_Penggajian_Karyawan/solve.scala[0m
+2026.12.22 03:24:04 WARN  Could not load snapshot text for /home/ansupedia/Documents/pemrog/uas-gpt/S02B_OOP_Penggajian_Karyawan/solve.scala[0m
+2026.12.22 03:24:05 WARN  Could not load snapshot text for /home/ansupedia/Documents/pemrog/uas-gpt/S02B_OOP_Penggajian_Karyawan/solve.scala[0m
+2026.12.22 03:24:06 WARN  Could not load snapshot text for /home/ansupedia/Documents/pemrog/uas-gpt/S02B_OOP_Penggajian_Karyawan/solve.scala[0m
+2026.12.22 03:24:06 WARN  Could not load snapshot text for /home/ansupedia/Documents/pemrog/uas-gpt/S02B_OOP_Penggajian_Karyawan/solve.scala[0m
+2026.12.22 03:24:07 INFO  compiling s02b_oop_penggajian_karyawan_41e103cfb2 (1 scala source)[0m
+2026.12.22 03:24:07 WARN  Could not load snapshot text for /home/ansupedia/Documents/pemrog/uas-gpt/S02B_OOP_Penggajian_Karyawan/solve.scala[0m
+2026.12.22 03:24:08 WARN  Could not load snapshot text for /home/ansupedia/Documents/pemrog/uas-gpt/S02B_OOP_Penggajian_Karyawan/solve.scala[0m
+2026.12.22 03:24:09 WARN  Could not load snapshot text for /home/ansupedia/Documents/pemrog/uas-gpt/S02B_OOP_Penggajian_Karyawan/solve.scala[0m
+2026.12.22 03:24:09 INFO  time: compiled S02B_OOP_Penggajian_Karyawan_41e103cfb2 in 1.72s[0m
+2026.12.22 03:24:09 WARN  Could not load snapshot text for /home/ansupedia/Documents/pemrog/uas-gpt/S02B_OOP_Penggajian_Karyawan/solve.scala[0m
+2026.12.22 03:24:10 WARN  Could not load snapshot text for /home/ansupedia/Documents/pemrog/uas-gpt/S02B_OOP_Penggajian_Karyawan/solve.scala[0m
+2026.12.22 03:24:10 WARN  Could not load snapshot text for /home/ansupedia/Documents/pemrog/uas-gpt/S02B_OOP_Penggajian_Karyawan/solve.scala[0m
+2026.12.22 03:24:11 INFO  compiling s02b_oop_penggajian_karyawan_41e103cfb2 (1 scala source)[0m
+2026.12.22 03:24:11 INFO  time: compiled S02B_OOP_Penggajian_Karyawan_41e103cfb2 in 0.88s[0m
+2026.12.22 03:24:13 WARN  Could not load snapshot text for /home/ansupedia/Documents/pemrog/uas-gpt/S02B_OOP_Penggajian_Karyawan/solve.scala[0m
+2026.12.22 03:24:13 WARN  Could not load snapshot text for /home/ansupedia/Documents/pemrog/uas-gpt/S02B_OOP_Penggajian_Karyawan/solve.scala[0m
+2026.12.22 03:24:13 WARN  Could not load snapshot text for /home/ansupedia/Documents/pemrog/uas-gpt/S02B_OOP_Penggajian_Karyawan/solve.scala[0m
+2026.12.22 03:24:13 WARN  Could not load snapshot text for /home/ansupedia/Documents/pemrog/uas-gpt/S02B_OOP_Penggajian_Karyawan/solve.scala[0m
+2026.12.22 03:24:13 WARN  Could not load snapshot text for /home/ansupedia/Documents/pemrog/uas-gpt/S02B_OOP_Penggajian_Karyawan/solve.scala[0m
+2026.12.22 03:24:15 WARN  Could not load snapshot text for /home/ansupedia/Documents/pemrog/uas-gpt/S02B_OOP_Penggajian_Karyawan/solve.scala[0m
+2026.12.22 03:24:15 WARN  Could not load snapshot text for /home/ansupedia/Documents/pemrog/uas-gpt/S02B_OOP_Penggajian_Karyawan/solve.scala[0m
+2026.12.22 03:24:15 WARN  Could not load snapshot text for /home/ansupedia/Documents/pemrog/uas-gpt/S02B_OOP_Penggajian_Karyawan/solve.scala[0m
+2026.12.22 03:24:16 INFO  compiling s02b_oop_penggajian_karyawan_41e103cfb2 (1 scala source)[0m
+2026.12.22 03:24:16 WARN  Could not load snapshot text for /home/ansupedia/Documents/pemrog/uas-gpt/S02B_OOP_Penggajian_Karyawan/solve.scala[0m
+2026.12.22 03:24:17 WARN  there were 2 deprecation warnings; re-run with -deprecation for details[0m
+2026.12.22 03:24:17 INFO  time: compiled S02B_OOP_Penggajian_Karyawan_41e103cfb2 in 1.16s[0m
+2026.12.22 03:24:40 INFO  compiling s02b_oop_penggajian_karyawan_41e103cfb2 (1 scala source)[0m
+2026.12.22 03:24:40 WARN  there were 2 deprecation warnings; re-run with -deprecation for details[0m
+2026.12.22 03:24:40 INFO  time: compiled S02B_OOP_Penggajian_Karyawan_41e103cfb2 in 0.5s[0m
+Dec 22, 2026 3:25:04 AM org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+WARNING: Unmatched cancel notification for request id 5529
+2026.12.22 03:25:05 INFO  compiling s02b_oop_penggajian_karyawan_41e103cfb2 (1 scala source)[0m
+2026.12.22 03:25:05 INFO  time: compiled S02B_OOP_Penggajian_Karyawan_41e103cfb2 in 0.35s[0m
+Dec 22, 2026 3:25:07 AM org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+WARNING: Unmatched cancel notification for request id 5564
+2026.12.22 03:25:11 INFO  compiling s02b_oop_penggajian_karyawan_41e103cfb2 (1 scala source)[0m
+2026.12.22 03:25:11 WARN  there were 2 deprecation warnings; re-run with -deprecation for details[0m
+2026.12.22 03:25:11 INFO  time: compiled S02B_OOP_Penggajian_Karyawan_41e103cfb2 in 0.79s[0m
+2026.12.22 03:25:14 INFO  compiling s02b_oop_penggajian_karyawan_41e103cfb2 (1 scala source)[0m
+2026.12.22 03:25:14 WARN  Could not load snapshot text for /home/ansupedia/Documents/pemrog/uas-gpt/S02B_OOP_Penggajian_Karyawan/solve.scala[0m
+2026.12.22 03:25:14 WARN  there were 2 deprecation warnings; re-run with -deprecation for details[0m
+2026.12.22 03:25:14 INFO  time: compiled S02B_OOP_Penggajian_Karyawan_41e103cfb2 in 0.65s[0m
+Dec 22, 2026 3:25:16 AM org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+WARNING: Unmatched cancel notification for request id 5702
+2026.12.22 03:25:18 INFO  compiling s02b_oop_penggajian_karyawan_41e103cfb2 (1 scala source)[0m
+2026.12.22 03:25:18 WARN  there were 2 deprecation warnings; re-run with -deprecation for details[0m
+2026.12.22 03:25:18 INFO  time: compiled S02B_OOP_Penggajian_Karyawan_41e103cfb2 in 0.7s[0m
+2026.12.22 03:25:21 INFO  compiling s02b_oop_penggajian_karyawan_41e103cfb2 (1 scala source)[0m
+2026.12.22 03:25:21 WARN  there were 2 deprecation warnings; re-run with -deprecation for details[0m
+2026.12.22 03:25:21 INFO  time: compiled S02B_OOP_Penggajian_Karyawan_41e103cfb2 in 0.47s[0m
+2026.12.22 03:25:47 INFO  compiling s02b_oop_penggajian_karyawan_41e103cfb2 (1 scala source)[0m
+2026.12.22 03:25:47 WARN  there were 2 deprecation warnings; re-run with -deprecation for details[0m
+2026.12.22 03:25:47 INFO  time: compiled S02B_OOP_Penggajian_Karyawan_41e103cfb2 in 0.6s[0m
+2026.12.22 03:25:49 INFO  compiling s02b_oop_penggajian_karyawan_41e103cfb2 (1 scala source)[0m
+2026.12.22 03:25:49 WARN  there were 2 deprecation warnings; re-run with -deprecation for details[0m
+2026.12.22 03:25:49 INFO  time: compiled S02B_OOP_Penggajian_Karyawan_41e103cfb2 in 0.55s[0m
+2026.12.22 03:26:10 INFO  compiling s02b_oop_penggajian_karyawan_41e103cfb2 (1 scala source)[0m
+2026.12.22 03:26:10 INFO  time: compiled S02B_OOP_Penggajian_Karyawan_41e103cfb2 in 0.23s[0m
+2026.12.22 03:26:11 INFO  compiling s02b_oop_penggajian_karyawan_41e103cfb2 (1 scala source)[0m
+2026.12.22 03:26:11 WARN  there were 2 deprecation warnings; re-run with -deprecation for details[0m
+2026.12.22 03:26:11 INFO  time: compiled S02B_OOP_Penggajian_Karyawan_41e103cfb2 in 0.55s[0m
+2026.12.22 03:26:13 INFO  compiling s02b_oop_penggajian_karyawan_41e103cfb2 (1 scala source)[0m
+2026.12.22 03:26:13 WARN  there were 2 deprecation warnings; re-run with -deprecation for details[0m
+2026.12.22 03:26:13 INFO  time: compiled S02B_OOP_Penggajian_Karyawan_41e103cfb2 in 0.85s[0m
+2026.12.22 03:26:16 INFO  compiling s02b_oop_penggajian_karyawan_41e103cfb2 (1 scala source)[0m
+2026.12.22 03:26:16 INFO  time: compiled S02B_OOP_Penggajian_Karyawan_41e103cfb2 in 0.25s[0m
+2026.12.22 03:26:18 INFO  compiling s02b_oop_penggajian_karyawan_41e103cfb2 (1 scala source)[0m
+2026.12.22 03:26:18 INFO  time: compiled S02B_OOP_Penggajian_Karyawan_41e103cfb2 in 0.65s[0m
+2026.12.22 03:26:52 INFO  compiling s02b_oop_penggajian_karyawan_41e103cfb2 (1 scala source)[0m
+2026.12.22 03:26:52 INFO  time: compiled S02B_OOP_Penggajian_Karyawan_41e103cfb2 in 0.74s[0m
+2026.12.22 03:26:58 INFO  compiling s02b_oop_penggajian_karyawan_41e103cfb2 (1 scala source)[0m
+2026.12.22 03:26:58 INFO  time: compiled S02B_OOP_Penggajian_Karyawan_41e103cfb2 in 0.31s[0m
+2026.12.22 03:27:10 INFO  compiling s02b_oop_penggajian_karyawan_41e103cfb2 (1 scala source)[0m
+2026.12.22 03:27:10 INFO  time: compiled S02B_OOP_Penggajian_Karyawan_41e103cfb2 in 0.27s[0m
+2026.12.22 03:27:13 INFO  compiling s02b_oop_penggajian_karyawan_41e103cfb2 (1 scala source)[0m
+2026.12.22 03:27:13 INFO  time: compiled S02B_OOP_Penggajian_Karyawan_41e103cfb2 in 0.8s[0m
+2026.12.22 03:27:14 INFO  compiling s02b_oop_penggajian_karyawan_41e103cfb2 (1 scala source)[0m
+2026.12.22 03:27:14 INFO  time: compiled S02B_OOP_Penggajian_Karyawan_41e103cfb2 in 0.64s[0m
+2026.12.22 03:27:17 INFO  compiling s02b_oop_penggajian_karyawan_41e103cfb2 (1 scala source)[0m
+2026.12.22 03:27:17 ERROR scalafmt: [3.11.5] /home/ansupedia/Documents/pemrog/uas-gpt/S02B_OOP_Penggajian_Karyawan/solve.scala:8: error: [dialect scala3] secondary constructor needs explicit parameter list
+    def this.nama(nama)
+            ^[0m
+2026.12.22 03:27:17 INFO  time: compiled S02B_OOP_Penggajian_Karyawan_41e103cfb2 in 0.35s[0m
+2026.12.22 03:27:52 INFO  compiling s02b_oop_penggajian_karyawan_41e103cfb2 (1 scala source)[0m
+2026.12.22 03:27:52 INFO  time: compiled S02B_OOP_Penggajian_Karyawan_41e103cfb2 in 0.19s[0m
+Dec 22, 2026 3:28:02 AM org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+WARNING: Unmatched cancel notification for request id 6397
+2026.12.22 03:28:03 INFO  compiling s02b_oop_penggajian_karyawan_41e103cfb2 (1 scala source)[0m
+2026.12.22 03:28:03 INFO  time: compiled S02B_OOP_Penggajian_Karyawan_41e103cfb2 in 0.23s[0m
+2026.12.22 03:28:04 INFO  compiling s02b_oop_penggajian_karyawan_41e103cfb2 (1 scala source)[0m
+2026.12.22 03:28:04 INFO  time: compiled S02B_OOP_Penggajian_Karyawan_41e103cfb2 in 0.24s[0m
+2026.12.22 03:29:10 INFO  compiling s02b_oop_penggajian_karyawan_41e103cfb2 (1 scala source)[0m
+2026.12.22 03:29:10 INFO  time: compiled S02B_OOP_Penggajian_Karyawan_41e103cfb2 in 0.3s[0m
+2026.12.22 03:29:15 INFO  compiling s02b_oop_penggajian_karyawan_41e103cfb2 (1 scala source)[0m
+2026.12.22 03:29:15 INFO  time: compiled S02B_OOP_Penggajian_Karyawan_41e103cfb2 in 0.2s[0m
+2026.12.22 03:29:22 INFO  compiling s02b_oop_penggajian_karyawan_41e103cfb2 (1 scala source)[0m
+2026.12.22 03:29:22 INFO  time: compiled S02B_OOP_Penggajian_Karyawan_41e103cfb2 in 0.24s[0m
+2026.12.22 03:29:28 INFO  compiling s02b_oop_penggajian_karyawan_41e103cfb2 (1 scala source)[0m
+2026.12.22 03:29:28 WARN  there was 1 deprecation warning; re-run with -deprecation for details[0m
+2026.12.22 03:29:28 INFO  time: compiled S02B_OOP_Penggajian_Karyawan_41e103cfb2 in 0.39s[0m
+2026.12.22 03:29:28 INFO  compiling s02b_oop_penggajian_karyawan_41e103cfb2 (1 scala source)[0m
+2026.12.22 03:29:29 WARN  there was 1 deprecation warning; re-run with -deprecation for details[0m
+2026.12.22 03:29:29 INFO  time: compiled S02B_OOP_Penggajian_Karyawan_41e103cfb2 in 0.42s[0m
+2026.12.22 03:29:44 INFO  compiling s02b_oop_penggajian_karyawan_41e103cfb2 (1 scala source)[0m
+2026.12.22 03:29:44 WARN  there was 1 deprecation warning; re-run with -deprecation for details[0m
+2026.12.22 03:29:44 INFO  time: compiled S02B_OOP_Penggajian_Karyawan_41e103cfb2 in 0.27s[0m
+2026.12.22 03:29:56 INFO  compiling s02b_oop_penggajian_karyawan_41e103cfb2 (1 scala source)[0m
+2026.12.22 03:29:56 WARN  there was 1 deprecation warning; re-run with -deprecation for details[0m
+2026.12.22 03:29:56 INFO  time: compiled S02B_OOP_Penggajian_Karyawan_41e103cfb2 in 0.36s[0m
+2026.12.22 03:29:56 INFO  compiling s02b_oop_penggajian_karyawan_41e103cfb2 (1 scala source)[0m
+2026.12.22 03:29:56 WARN  there was 1 deprecation warning; re-run with -deprecation for details[0m
+2026.12.22 03:29:56 INFO  time: compiled S02B_OOP_Penggajian_Karyawan_41e103cfb2 in 0.27s[0m
+2026.12.22 03:30:08 INFO  compiling s02b_oop_penggajian_karyawan_41e103cfb2 (1 scala source)[0m
+2026.12.22 03:30:08 INFO  time: compiled S02B_OOP_Penggajian_Karyawan_41e103cfb2 in 0.47s[0m
+2026.12.22 03:30:16 INFO  compiling s02b_oop_penggajian_karyawan_41e103cfb2 (1 scala source)[0m
+2026.12.22 03:30:16 INFO  time: compiled S02B_OOP_Penggajian_Karyawan_41e103cfb2 in 0.6s[0m
+2026.12.22 03:30:22 INFO  compiling s02b_oop_penggajian_karyawan_41e103cfb2 (1 scala source)[0m
+2026.12.22 03:30:22 INFO  time: compiled S02B_OOP_Penggajian_Karyawan_41e103cfb2 in 0.19s[0m
+2026.12.22 03:30:24 INFO  compiling s02b_oop_penggajian_karyawan_41e103cfb2 (1 scala source)[0m
+2026.12.22 03:30:24 INFO  time: compiled S02B_OOP_Penggajian_Karyawan_41e103cfb2 in 0.56s[0m
+2026.12.22 03:31:25 INFO  compiling s02b_oop_penggajian_karyawan_41e103cfb2 (1 scala source)[0m
+2026.12.22 03:31:25 INFO  time: compiled S02B_OOP_Penggajian_Karyawan_41e103cfb2 in 0.39s[0m
+2026.12.22 03:31:27 INFO  compiling s02b_oop_penggajian_karyawan_41e103cfb2 (1 scala source)[0m
+2026.12.22 03:31:27 INFO  time: compiled S02B_OOP_Penggajian_Karyawan_41e103cfb2 in 0.57s[0m
+2026.12.22 03:31:29 INFO  compiling s02b_oop_penggajian_karyawan_41e103cfb2 (1 scala source)[0m
+2026.12.22 03:31:29 INFO  time: compiled S02B_OOP_Penggajian_Karyawan_41e103cfb2 in 0.2s[0m
+2026.12.22 03:31:30 WARN  Could not load snapshot text for /home/ansupedia/Documents/pemrog/uas-gpt/S02B_OOP_Penggajian_Karyawan/solve.scala[0m
+2026.12.22 03:31:31 WARN  Could not load snapshot text for /home/ansupedia/Documents/pemrog/uas-gpt/S02B_OOP_Penggajian_Karyawan/solve.scala[0m
+2026.12.22 03:31:34 WARN  Could not load snapshot text for /home/ansupedia/Documents/pemrog/uas-gpt/S02B_OOP_Penggajian_Karyawan/solve.scala[0m
+2026.12.22 03:31:34 WARN  Could not load snapshot text for /home/ansupedia/Documents/pemrog/uas-gpt/S02B_OOP_Penggajian_Karyawan/solve.scala[0m
+2026.12.22 03:31:35 INFO  compiling s02b_oop_penggajian_karyawan_41e103cfb2 (1 scala source)[0m
+2026.12.22 03:31:36 WARN  Could not load snapshot text for /home/ansupedia/Documents/pemrog/uas-gpt/S02B_OOP_Penggajian_Karyawan/solve.scala[0m
+2026.12.22 03:31:35 INFO  time: compiled S02B_OOP_Penggajian_Karyawan_41e103cfb2 in 0.51s[0m
+2026.12.22 03:31:38 INFO  compiling s02b_oop_penggajian_karyawan_41e103cfb2 (1 scala source)[0m
+2026.12.22 03:31:38 INFO  time: compiled S02B_OOP_Penggajian_Karyawan_41e103cfb2 in 0.29s[0m
+Dec 22, 2026 3:31:49 AM org.eclipse.lsp4j.jsonrpc.RemoteEndpoint handleCancellation
+WARNING: Unmatched cancel notification for request id 7180
+2026.12.22 03:31:51 INFO  compiling s02b_oop_penggajian_karyawan_41e103cfb2 (1 scala source)[0m
+2026.12.22 03:31:51 INFO  time: compiled S02B_OOP_Penggajian_Karyawan_41e103cfb2 in 0.27s[0m
+2026.12.22 03:31:53 INFO  compiling s02b_oop_penggajian_karyawan_41e103cfb2 (1 scala source)[0m
+2026.12.22 03:31:53 INFO  time: compiled S02B_OOP_Penggajian_Karyawan_41e103cfb2 in 0.25s[0m
+2026.12.22 03:31:56 INFO  compiling s02b_oop_penggajian_karyawan_41e103cfb2 (1 scala source)[0m
+2026.12.22 03:31:56 INFO  time: compiled S02B_OOP_Penggajian_Karyawan_41e103cfb2 in 0.63s[0m
+2026.12.22 03:31:57 INFO  compiling s02b_oop_penggajian_karyawan_41e103cfb2 (1 scala source)[0m
+2026.12.22 03:31:57 INFO  time: compiled S02B_OOP_Penggajian_Karyawan_41e103cfb2 in 0.61s[0m
